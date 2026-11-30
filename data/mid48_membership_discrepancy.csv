@@ -1,0 +1,95 @@
+﻿code,expected_from_216_minus_168,currently_assigned_to_MID48,finding
+B01,True,False,Expected in 216-minus-168 expansion; missing from MID48
+B03,True,False,Expected in 216-minus-168 expansion; missing from MID48
+B04,True,False,Expected in 216-minus-168 expansion; missing from MID48
+B05,True,False,Expected in 216-minus-168 expansion; missing from MID48
+B07,True,False,Expected in 216-minus-168 expansion; missing from MID48
+B08,True,False,Expected in 216-minus-168 expansion; missing from MID48
+B10,True,False,Expected in 216-minus-168 expansion; missing from MID48
+B11,True,False,Expected in 216-minus-168 expansion; missing from MID48
+B12,True,False,Expected in 216-minus-168 expansion; missing from MID48
+B13,True,False,Expected in 216-minus-168 expansion; missing from MID48
+BG01,True,False,Expected in 216-minus-168 expansion; missing from MID48
+BG02,True,False,Expected in 216-minus-168 expansion; missing from MID48
+BG03,True,False,Expected in 216-minus-168 expansion; missing from MID48
+BG05,True,False,Expected in 216-minus-168 expansion; missing from MID48
+BG06,True,False,Expected in 216-minus-168 expansion; missing from MID48
+BG07,True,False,Expected in 216-minus-168 expansion; missing from MID48
+BG08,True,False,Expected in 216-minus-168 expansion; missing from MID48
+BG10,True,False,Expected in 216-minus-168 expansion; missing from MID48
+BG11,True,False,Expected in 216-minus-168 expansion; missing from MID48
+BG12,True,False,Expected in 216-minus-168 expansion; missing from MID48
+BG13,True,False,Expected in 216-minus-168 expansion; missing from MID48
+BG14,True,False,Expected in 216-minus-168 expansion; missing from MID48
+BG15,True,False,Expected in 216-minus-168 expansion; missing from MID48
+BG16,True,False,Expected in 216-minus-168 expansion; missing from MID48
+BG17,True,False,Expected in 216-minus-168 expansion; missing from MID48
+BG18,True,False,Expected in 216-minus-168 expansion; missing from MID48
+BG19,True,False,Expected in 216-minus-168 expansion; missing from MID48
+BG20,True,False,Expected in 216-minus-168 expansion; missing from MID48
+BG22,True,False,Expected in 216-minus-168 expansion; missing from MID48
+BG23,True,False,Expected in 216-minus-168 expansion; missing from MID48
+G05,True,False,Expected in 216-minus-168 expansion; missing from MID48
+G07,True,False,Expected in 216-minus-168 expansion; missing from MID48
+G08,True,False,Expected in 216-minus-168 expansion; missing from MID48
+G09,True,False,Expected in 216-minus-168 expansion; missing from MID48
+G10,True,False,Expected in 216-minus-168 expansion; missing from MID48
+G11,True,False,Expected in 216-minus-168 expansion; missing from MID48
+G13,True,False,Expected in 216-minus-168 expansion; missing from MID48
+G14,True,False,Expected in 216-minus-168 expansion; missing from MID48
+G15,True,False,Expected in 216-minus-168 expansion; missing from MID48
+G16,True,False,Expected in 216-minus-168 expansion; missing from MID48
+G17,True,False,Expected in 216-minus-168 expansion; missing from MID48
+G18,True,False,Expected in 216-minus-168 expansion; missing from MID48
+G19,True,False,Expected in 216-minus-168 expansion; missing from MID48
+G20,True,False,Expected in 216-minus-168 expansion; missing from MID48
+G21,True,False,Expected in 216-minus-168 expansion; missing from MID48
+G22,True,False,Expected in 216-minus-168 expansion; missing from MID48
+G23,True,False,Expected in 216-minus-168 expansion; missing from MID48
+0,False,True,Assigned to MID48 but not in 216-minus-168 expansion
+B114,False,True,Assigned to MID48 but not in 216-minus-168 expansion
+BG09,False,True,Assigned to MID48 but not in 216-minus-168 expansion
+BG211,False,True,Assigned to MID48 but not in 216-minus-168 expansion
+E14,False,True,Assigned to MID48 but not in 216-minus-168 expansion
+G012,False,True,Assigned to MID48 but not in 216-minus-168 expansion
+G47,False,True,Assigned to MID48 but not in 216-minus-168 expansion
+NG01,False,True,Assigned to MID48 but not in 216-minus-168 expansion
+NG02,False,True,Assigned to MID48 but not in 216-minus-168 expansion
+NG03,False,True,Assigned to MID48 but not in 216-minus-168 expansion
+NG04,False,True,Assigned to MID48 but not in 216-minus-168 expansion
+R05,False,True,Assigned to MID48 but not in 216-minus-168 expansion
+R112,False,True,Assigned to MID48 but not in 216-minus-168 expansion
+R17,False,True,Assigned to MID48 but not in 216-minus-168 expansion
+R210,False,True,Assigned to MID48 but not in 216-minus-168 expansion
+R24,False,True,Assigned to MID48 but not in 216-minus-168 expansion
+R30,False,True,Assigned to MID48 but not in 216-minus-168 expansion
+R31,False,True,Assigned to MID48 but not in 216-minus-168 expansion
+R38,False,True,Assigned to MID48 but not in 216-minus-168 expansion
+V13,False,True,Assigned to MID48 but not in 216-minus-168 expansion
+WG04,False,True,Assigned to MID48 but not in 216-minus-168 expansion
+WG05,False,True,Assigned to MID48 but not in 216-minus-168 expansion
+WG06,False,True,Assigned to MID48 but not in 216-minus-168 expansion
+WG07,False,True,Assigned to MID48 but not in 216-minus-168 expansion
+WG08,False,True,Assigned to MID48 but not in 216-minus-168 expansion
+WG09,False,True,Assigned to MID48 but not in 216-minus-168 expansion
+WG10,False,True,Assigned to MID48 but not in 216-minus-168 expansion
+WG11,False,True,Assigned to MID48 but not in 216-minus-168 expansion
+Y11,False,True,Assigned to MID48 but not in 216-minus-168 expansion
+Y110,False,True,Assigned to MID48 but not in 216-minus-168 expansion
+Y12,False,True,Assigned to MID48 but not in 216-minus-168 expansion
+Y17,False,True,Assigned to MID48 but not in 216-minus-168 expansion
+Y27,False,True,Assigned to MID48 but not in 216-minus-168 expansion
+YG05,False,True,Assigned to MID48 but not in 216-minus-168 expansion
+YG10,False,True,Assigned to MID48 but not in 216-minus-168 expansion
+YG12,False,True,Assigned to MID48 but not in 216-minus-168 expansion
+YG14,False,True,Assigned to MID48 but not in 216-minus-168 expansion
+YG15,False,True,Assigned to MID48 but not in 216-minus-168 expansion
+YG16,False,True,Assigned to MID48 but not in 216-minus-168 expansion
+YG17,False,True,Assigned to MID48 but not in 216-minus-168 expansion
+YG215,False,True,Assigned to MID48 but not in 216-minus-168 expansion
+YG611,False,True,Assigned to MID48 but not in 216-minus-168 expansion
+YR06,False,True,Assigned to MID48 but not in 216-minus-168 expansion
+YR09,False,True,Assigned to MID48 but not in 216-minus-168 expansion
+YR12,False,True,Assigned to MID48 but not in 216-minus-168 expansion
+YR26,False,True,Assigned to MID48 but not in 216-minus-168 expansion
+YR37,False,True,Assigned to MID48 but not in 216-minus-168 expansion
