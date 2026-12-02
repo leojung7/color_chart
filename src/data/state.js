@@ -3,7 +3,7 @@ import { masterMarkers } from './masterCatalog.js';
 let cachedMarkers = null;
 
 export const defaultState = {
-    selectedSets: ["320", "PASTEL48", "MID48"],
+    selectedSets: ["ALL"],
     swatched: {},
     favorites: {},
     ink: {},
@@ -14,39 +14,77 @@ export const defaultState = {
     palettes: [{ name: "Sakura Blush Triad", codes: ["R22", "R23", "R38"] }]
 };
 
+export function markerKey(marker) {
+    return marker?.id || marker?.code || "";
+}
+
+function uniqueMarkerMatch(identifier, allMarkers = getAllMarkers()) {
+    if (!identifier) return null;
+    const q = String(identifier).trim().toLowerCase();
+    const exact = allMarkers.filter(m =>
+        String(m.id || '').toLowerCase() === q ||
+        String(m.code || '').toLowerCase() === q
+    );
+    if (exact.length === 1) return exact[0];
+    if (exact.length > 1) return null;
+    const secondary = allMarkers.filter(m =>
+        String(m.old || '').toLowerCase() === q ||
+        (Array.isArray(m.aliases) && m.aliases.some(a => String(a).toLowerCase() === q)) ||
+        (Array.isArray(m.legacyIds) && m.legacyIds.some(a => String(a).toLowerCase() === q))
+    );
+    return secondary.length === 1 ? secondary[0] : null;
+}
+
+export function resolveMarker(identifier) {
+    return uniqueMarkerMatch(identifier);
+}
+
+function migrateKeyedMap(input, allMarkers) {
+    const output = {};
+    for (const [key, value] of Object.entries(input || {})) {
+        const marker = uniqueMarkerMatch(key, allMarkers);
+        output[marker ? markerKey(marker) : key] = value;
+    }
+    return output;
+}
+
+function migrateCodeList(list, allMarkers) {
+    if (!Array.isArray(list)) return [];
+    return list.map(value => {
+        const marker = uniqueMarkerMatch(value, allMarkers);
+        return marker ? marker.code : value;
+    });
+}
+
 function loadInitialState() {
     try {
         const parsed = JSON.parse(localStorage.getItem('ohuhu_ultimate_v5') || 'null');
         if (!parsed) return structuredClone(defaultState);
-        const savedSets = Array.isArray(parsed.selectedSets) && parsed.selectedSets.length
-            ? parsed.selectedSets
-            : ["320"];
-        // Older project versions defaulted to the 320 core set, which hid the
-        // 24 specialty-only records in the 344-color master catalog. Upgrade
-        // that untouched default selection to the complete 344-color view.
-        const hasProgress = Object.keys(parsed.swatched || {}).length > 0 ||
-            Object.keys(parsed.favorites || {}).length > 0 ||
-            Object.keys(parsed.ink || {}).length > 0 ||
-            (Array.isArray(parsed.customMarkers) && parsed.customMarkers.length > 0);
-        const selectedSets = !hasProgress && savedSets.length === 1 && savedSets[0] === "320"
-            ? ["320", "PASTEL48", "MID48"]
-            : savedSets;
+        const customMarkers = Array.isArray(parsed.customMarkers) ? parsed.customMarkers : [];
+        const allMarkers = [...masterMarkers, ...customMarkers];
+        const palettes = Array.isArray(parsed.palettes) ? parsed.palettes.map(p => ({
+            ...p,
+            codes: migrateCodeList(p.codes, allMarkers)
+        })) : structuredClone(defaultState.palettes);
+        const savedSets = Array.isArray(parsed.selectedSets) && parsed.selectedSets.length ? parsed.selectedSets : ["ALL"];
+        // The original app defaulted to ["320"]. Upgrade that untouched default to the full catalog view.
+        // Any other explicit multi-set/single-set selection is preserved.
+        const selectedSets = savedSets.length === 1 && savedSets[0] === "320" ? ["ALL"] : savedSets;
         return {
             selectedSets,
-            swatched: parsed.swatched || {},
-            favorites: parsed.favorites || {},
-            ink: parsed.ink || {},
-            usage: parsed.usage || {},
-            tray: Array.isArray(parsed.tray) ? parsed.tray : [],
-            customMarkers: Array.isArray(parsed.customMarkers) ? parsed.customMarkers : [],
+            swatched: migrateKeyedMap(parsed.swatched, allMarkers),
+            favorites: migrateKeyedMap(parsed.favorites, allMarkers),
+            ink: migrateKeyedMap(parsed.ink, allMarkers),
+            usage: migrateKeyedMap(parsed.usage, allMarkers),
+            tray: migrateCodeList(parsed.tray, allMarkers),
+            customMarkers,
             glazeHistory: Array.isArray(parsed.glazeHistory) ? parsed.glazeHistory : [],
-            palettes: Array.isArray(parsed.palettes) ? parsed.palettes : structuredClone(defaultState.palettes)
+            palettes
         };
     } catch (e) {
         return structuredClone(defaultState);
     }
 }
-
 export let state = loadInitialState();
 
 export function replaceState(newState) {
@@ -67,6 +105,8 @@ export function getAllMarkers() {
 }
 
 export function trackUsage(code) {
-    state.usage[code] = (state.usage[code] || 0) + 1;
+    const marker = resolveMarker(code);
+    const key = marker ? markerKey(marker) : code;
+    state.usage[key] = (state.usage[key] || 0) + 1;
     saveState();
 }

@@ -1,4 +1,4 @@
-import { state, saveState, getAllMarkers } from '../data/state.js';
+import { state, saveState, getAllMarkers, markerKey, resolveMarker } from '../data/state.js';
 import { getLuma, getTemperature } from '../data/colorMath.js';
 import { availableSets, familyTitles } from '../catalog/catalogConfig.js';
 import { renderTray } from '../tray/blendingTray.js';
@@ -17,7 +17,11 @@ export function renderSetCheckboxes() {
 }
 
 export function toggleSet(id) {
-    if (state.selectedSets.includes(id)) {
+    if (id === "ALL") {
+        state.selectedSets = ["ALL"];
+    } else if (state.selectedSets.includes("ALL")) {
+        state.selectedSets = [id];
+    } else if (state.selectedSets.includes(id)) {
         if (state.selectedSets.length > 1) state.selectedSets = state.selectedSets.filter(s => s !== id);
     } else {
         state.selectedSets.push(id);
@@ -45,8 +49,8 @@ export function getFilteredMarkers() {
     const famFilter = famEl ? famEl.value : 'ALL';
 
     return getAllMarkers().filter(m => {
-        const overlapCount = m.sets ? m.sets.filter(s => state.selectedSets.includes(s)).length : 1;
-        const inkPct = state.ink[m.code] !== undefined ? state.ink[m.code] : 100;
+        const overlapCount = state.selectedSets.includes("ALL") ? 1 : (m.sets ? m.sets.filter(s => state.selectedSets.includes(s)).length : 1);
+        const inkPct = state.ink[markerKey(m)] !== undefined ? state.ink[markerKey(m)] : 100;
 
         if (mode === 'owned' && m.sets && overlapCount === 0) return false;
         if (mode === 'missing' && m.sets && overlapCount > 0) return false;
@@ -59,7 +63,8 @@ export function getFilteredMarkers() {
             const matchName = m.name.toLowerCase().includes(query);
             const matchOld = (m.old || '').toLowerCase().includes(query);
             const matchCopic = (m.copic || '').toLowerCase().includes(query);
-            if (!matchCode && !matchName && !matchOld && !matchCopic) return false;
+            const matchAlias = (m.aliases || []).some(a => String(a).toLowerCase().includes(query));
+            if (!matchCode && !matchName && !matchOld && !matchCopic && !matchAlias) return false;
         }
         return true;
     });
@@ -72,7 +77,7 @@ export function renderChart() {
     const mode = modeEl ? modeEl.value : 'owned';
     const all = getAllMarkers();
 
-    const lowCount = all.filter(m => (state.ink[m.code] !== undefined ? state.ink[m.code] : 100) <= 25).length;
+    const lowCount = all.filter(m => (state.ink[markerKey(m)] !== undefined ? state.ink[markerKey(m)] : 100) <= 25).length;
     const refillEl = document.getElementById('refillCount');
     if (refillEl) refillEl.innerText = lowCount;
 
@@ -84,7 +89,7 @@ export function renderChart() {
     const statsEl = document.getElementById('statsSummary');
     const progressEl = document.getElementById('swatchProgress');
     if (statsEl) statsEl.innerText = `Displaying ${list.length} markers`;
-    if (progressEl) progressEl.innerText = `Swatched: ${list.filter(m => state.swatched[m.code]).length} / ${list.length}`;
+    if (progressEl) progressEl.innerText = `Swatched: ${list.filter(m => state.swatched[markerKey(m)]).length} / ${list.length}`;
 
     if (list.length === 0) {
         container.innerHTML = `<div class="bg-slate-900 border border-slate-800 rounded-xl p-10 text-center text-xs text-slate-400">No markers match the current filters.</div>`;
@@ -105,10 +110,10 @@ export function renderChart() {
 }
 
 export function renderSwatchCard(m, mode) {
-    const isSwatched = !!state.swatched[m.code];
-    const isFav = !!state.favorites[m.code];
-    const inkPct = state.ink[m.code] !== undefined ? state.ink[m.code] : 100;
-    const overlapCount = m.sets ? m.sets.filter(s => state.selectedSets.includes(s)).length : 1;
+    const isSwatched = !!state.swatched[markerKey(m)];
+    const isFav = !!state.favorites[markerKey(m)];
+    const inkPct = state.ink[markerKey(m)] !== undefined ? state.ink[markerKey(m)] : 100;
+    const overlapCount = state.selectedSets.includes("ALL") ? 1 : (m.sets ? m.sets.filter(s => state.selectedSets.includes(s)).length : 1);
     const isDup = mode === 'duplicates' && overlapCount > 1;
 
     const inkColor = inkPct === 0 ? 'text-rose-400 font-bold' : inkPct <= 25 ? 'text-amber-400 font-bold' : 'opacity-65';
@@ -138,14 +143,18 @@ export function renderSwatchCard(m, mode) {
 }
 
 export function toggleSwatch(code) {
-    state.swatched[code] = !state.swatched[code];
+    const marker = resolveMarker(code);
+    const key = marker ? markerKey(marker) : code;
+    state.swatched[key] = !state.swatched[key];
     saveState();
     renderChart();
     renderFavoritesTab();
 }
 
 export function toggleFavorite(code) {
-    state.favorites[code] = !state.favorites[code];
+    const marker = resolveMarker(code);
+    const key = marker ? markerKey(marker) : code;
+    state.favorites[key] = !state.favorites[key];
     saveState();
     renderChart();
     renderFavoritesTab();
@@ -153,24 +162,26 @@ export function toggleFavorite(code) {
 
 export function bulkSwatchVisible(val) {
     const visible = getFilteredMarkers();
-    visible.forEach(m => { state.swatched[m.code] = val; });
+    visible.forEach(m => { state.swatched[markerKey(m)] = val; });
     saveState();
     renderChart();
 }
 
 export function cycleInkPct(code) {
     const steps = [100, 75, 50, 25, 10, 0];
-    const cur = state.ink[code] !== undefined ? state.ink[code] : 100;
-    state.ink[code] = steps[(steps.indexOf(cur) + 1) % steps.length];
+    const marker = resolveMarker(code);
+    const key = marker ? markerKey(marker) : code;
+    const cur = state.ink[key] !== undefined ? state.ink[key] : 100;
+    state.ink[key] = steps[(steps.indexOf(cur) + 1) % steps.length];
     saveState();
     renderChart();
     renderFavoritesTab();
 }
 
 export function copyRefillList() {
-    const low = getAllMarkers().filter(m => (state.ink[m.code] !== undefined ? state.ink[m.code] : 100) <= 25);
+    const low = getAllMarkers().filter(m => (state.ink[markerKey(m)] !== undefined ? state.ink[markerKey(m)] : 100) <= 25);
     if (low.length === 0) return alert("No markers are at 25% ink or lower.");
-    const txt = "Ohuhu Refill List:\n" + low.map(m => `- ${m.code} (Old: ${m.old}) ${m.name} [${state.ink[m.code] ?? 100}%]`).join("\n");
+    const txt = "Ohuhu Refill List:\n" + low.map(m => `- ${m.code} (Old: ${m.old}) ${m.name} [${state.ink[markerKey(m)] ?? 100}%]`).join("\n");
     navigator.clipboard.writeText(txt);
     alert(`Copied ${low.length} low/empty markers!`);
 }

@@ -1,12 +1,12 @@
-import { state, getAllMarkers } from '../data/state.js';
+import { state, getAllMarkers, markerKey, resolveMarker } from '../data/state.js';
 import { MAX_PALETTES, familyTitles } from '../catalog/catalogConfig.js';
 
 export function renderDashboard() {
     const all = getAllMarkers();
-    const owned = all.filter(m => !m.sets || m.sets.some(s => state.selectedSets.includes(s)));
-    const missing = all.filter(m => m.sets && !m.sets.some(s => state.selectedSets.includes(s)));
-    const swatched = owned.filter(m => state.swatched[m.code]);
-    const lowInk = owned.filter(m => (state.ink[m.code] !== undefined ? state.ink[m.code] : 100) <= 25);
+    const owned = all.filter(m => state.selectedSets.includes("ALL") || !m.sets || m.sets.some(s => state.selectedSets.includes(s)));
+    const missing = all.filter(m => !state.selectedSets.includes("ALL") && m.sets && !m.sets.some(s => state.selectedSets.includes(s)));
+    const swatched = owned.filter(m => state.swatched[markerKey(m)]);
+    const lowInk = owned.filter(m => (state.ink[markerKey(m)] !== undefined ? state.ink[markerKey(m)] : 100) <= 25);
 
     const statsEl = document.getElementById('dashboardStatsCards');
     if (statsEl) {
@@ -29,7 +29,7 @@ export function renderDashboard() {
     if (famGridEl) {
         famGridEl.innerHTML = families.map(fam => {
             const famTotal = all.filter(m => m.fam === fam);
-            const famOwned = famTotal.filter(m => !m.sets || m.sets.some(s => state.selectedSets.includes(s)));
+            const famOwned = famTotal.filter(m => state.selectedSets.includes("ALL") || !m.sets || m.sets.some(s => state.selectedSets.includes(s)));
             const pct = famTotal.length ? Math.round((famOwned.length / famTotal.length) * 100) : 0;
             return `
                 <div class="bg-slate-950 border border-slate-800 rounded-lg p-3">
@@ -46,8 +46,8 @@ export function renderDashboard() {
     if (topEl) {
         topEl.innerHTML = top.length
             ? top.map(([code, count]) => {
-                const m = all.find(x => x.code === code);
-                return `<div class="flex justify-between items-center bg-slate-950 p-2 rounded border border-slate-800"><span class="mono font-bold">${code} ${m ? m.name : ''}</span><span class="text-indigo-400 font-bold">${count} uses</span></div>`;
+                const m = all.find(x => markerKey(x) === code) || resolveMarker(code);
+                return `<div class="flex justify-between items-center bg-slate-950 p-2 rounded border border-slate-800"><span class="mono font-bold">${m ? m.code : code} ${m ? m.name : ''}</span><span class="text-indigo-400 font-bold">${count} uses</span></div>`;
             }).join('')
             : `<div class="text-slate-500">Use markers in your tray to build your usage heatmap.</div>`;
     }

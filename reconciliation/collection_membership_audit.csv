@@ -1,0 +1,18 @@
+﻿set_id,label,expected_count,actual_count,missing_codes,status
+ALL,All 344 Official Honolulu Colors,344,344,,PASS
+320,Honolulu 320 Basic,320,320,,PASS
+216,Honolulu 216,216,216,,PASS
+168,Honolulu 168,168,168,,PASS
+120,Honolulu 120,120,120,,PASS
+104,Honolulu 104,104,104,,PASS
+72,Honolulu 72,72,72,,PASS
+48,Honolulu 48 Basic,48,48,,PASS
+24,Honolulu 24 Basic,24,24,,PASS
+PASTEL96,Honolulu 96 Pastel,96,96,,PASS
+PASTEL48,Honolulu 48 Pastel — Sweetness,48,48,,PASS
+PASTEL48B,Honolulu New 48 Pastel — Blossoming,48,48,,PASS
+MID48,Honolulu 48 Mid-tone,48,48,,PASS
+SKIN24,Honolulu 24 Skin Tone,24,24,,PASS
+SKIN36,Honolulu 36 Skin Tone,36,36,,PASS
+GRAY36,Honolulu 36 Gray Tone,36,36,,PASS
+80,Legacy 80 Filter (73 of 80 records mapped),73,73,,PASS

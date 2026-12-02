@@ -1,11 +1,11 @@
-import { state, getAllMarkers } from '../data/state.js';
+import { state, getAllMarkers, markerKey } from '../data/state.js';
 import { renderSwatchCard } from '../chart/masterChart.js';
 
 export function renderFavoritesTab() {
     const container = document.getElementById('favoritesContainer');
-    const favCodes = Object.keys(state.favorites || {}).filter(c => state.favorites[c]);
+    const favIds = Object.keys(state.favorites || {}).filter(c => state.favorites[c]);
     const all = getAllMarkers();
-    const favMarkers = all.filter(m => favCodes.includes(m.code));
+    const favMarkers = all.filter(m => favIds.includes(markerKey(m)));
 
     const favCountNav = document.getElementById('favCountNav');
     if (favCountNav) favCountNav.innerText = favMarkers.length;

@@ -69,7 +69,7 @@ export function analyzeWheelColor(hex) {
 
 export function generateFisherYatesChallenge() {
     const all = getAllMarkers().filter(m => m.code !== "0" && m.code !== "120");
-    const owned = all.filter(m => !m.sets || m.sets.some(s => state.selectedSets.includes(s)));
+    const owned = all.filter(m => state.selectedSets.includes("ALL") || !m.sets || m.sets.some(s => state.selectedSets.includes(s)));
     const pool = owned.length >= 5 ? [...owned] : [...all];
 
     for (let i = pool.length - 1; i > 0; i--) {

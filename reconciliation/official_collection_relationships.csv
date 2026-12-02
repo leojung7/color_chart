@@ -1,0 +1,11 @@
+﻿official_relationship,result,official_guidance
+24,48,24 set is included in 48 set
+48,72,48 set is included in 72 set
+72,120,72 set is included in 120 set
+120,168,120 set is included in 168 set
+120 + 48 Pastel Sweetness,168,120 combined with 48 Pastel Sweetness totals 168
+168 + 48 Mid-tone,216,Adding 48 Mid-tone to 168 results in 216
+216 + 104,320,Adding 104 to 216 results in 320
+36 Gray Tone,standalone,Not included in classic nested sets
+36 Skin Tone,standalone,Not included in classic nested sets
+48 Pastel Sweetness + 48 Pastel Blossoming,96 Pastel,Two 48 pastel sets total 96 pastel colors

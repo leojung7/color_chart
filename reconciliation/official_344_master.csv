@@ -1,0 +1,345 @@
+﻿code,old,name,hex,hexStatus,sets,sourceStatus
+Y00,Y010,Lemon Mist,#FDFAF1,official-digital-chart-approximation,104|320|PASTEL48B|PASTEL96|80,official-chart-reconciled
+Y02,Y030,Lemon Chiffon,#F2EBBD,official-digital-chart-approximation,168|216|320|PASTEL48|PASTEL96|80,official-chart-reconciled
+Y03,G030,Pastel Yellow,#F2F1C3,official-digital-chart-approximation,104|320|PASTEL48B|PASTEL96|80,official-chart-reconciled
+Y06,Y040,Butter,#EEE290,official-digital-chart-approximation,104|320|PASTEL48B|PASTEL96|80,official-chart-reconciled
+Y07,GY6,Banana Cream,#E8D588,official-digital-chart-approximation,120|168|216|320|48|72|PASTEL48B|PASTEL96,official-chart-reconciled
+Y09,Y050,Summer Lemon,#E2CE6F,official-digital-chart-approximation,216|320|MID48,official-chart-reconciled
+Y14,G020,Pale Lemon Yellow,#EDEBA0,official-digital-chart-approximation,168|216|320|PASTEL48|PASTEL96|80,official-chart-reconciled
+Y17,Y080,Bright Lemon Yellow,#EBDE6B,official-digital-chart-approximation,104|320,official-chart-reconciled
+Y19,Y070,Canary,#E9CD3D,official-digital-chart-approximation,104|320|80,official-chart-reconciled
+Y111,Y2,Mustard,#E3AF35,official-digital-chart-approximation,120|168|216|24|320|48|72,official-chart-reconciled
+Y26,Y3,Light Gold,#E8C470,official-digital-chart-approximation,120|168|216|24|320|48|72|PASTEL48B|PASTEL96,official-chart-reconciled
+Y27,Y1,Sunflower,#E6BB5F,official-digital-chart-approximation,120|168|216|320|80,official-chart-reconciled
+Y28,Y6,Corn Yellow,#E1B053,official-digital-chart-approximation,120|168|216|320,official-chart-reconciled
+Y29,YR33,Melon Yellow,#E2A03F,official-digital-chart-approximation,120|168|216|320|72,official-chart-reconciled
+Y213,YR2,Dark Marigold,#D98F44,official-digital-chart-approximation,120|168|216|320|48|72,official-chart-reconciled
+Y215,Y180,Toffee,#CC8543,official-digital-chart-approximation,104|320,official-chart-reconciled
+Y216,YR1,Caramel,#C38C49,official-digital-chart-approximation,120|168|216|24|320|48|72|SKIN36,official-chart-reconciled
+Y34,Y121,Eggnog yellow,#F9F1DE,official-digital-chart-approximation,104|320|SKIN36,official-chart-reconciled
+Y39,Y260,Straw,#E1C282,official-digital-chart-approximation,216|320|MID48,official-chart-reconciled
+Y311,Y270,Termite Beige,#D4AF6B,official-digital-chart-approximation,216|320|MID48,official-chart-reconciled
+Y315,Y8,Olive Yellow,#BB8E4B,official-digital-chart-approximation,120|168|216|320,official-chart-reconciled
+Y42,Y110,Warm Ivory,#F5E4CA,official-digital-chart-approximation,104|320|PASTEL48B|PASTEL96|80,official-chart-reconciled
+Y45,YR240,Cream,#ECC59A,official-digital-chart-approximation,168|216|320|PASTEL48|PASTEL96,official-chart-reconciled
+Y46,YR250,Peach Yogurt,#ECB87F,official-digital-chart-approximation,216|320|MID48,official-chart-reconciled
+Y49,Y140,Autumn Leaf,#E3B168,official-digital-chart-approximation,104|320,official-chart-reconciled
+Y410,YR260,Goldenrod,#E4AF6B,official-digital-chart-approximation,216|320|MID48,official-chart-reconciled
+Y412,E490,Apple Cider,#DFAA80,official-digital-chart-approximation,216|320|MID48,official-chart-reconciled
+Y413,E240,Fawn,#D2A377,official-digital-chart-approximation,216|320|MID48,official-chart-reconciled
+Y415,Y9,Sand Storm,#C5925B,official-digital-chart-approximation,120|168|216|320|SKIN24|SKIN36,official-chart-reconciled
+Y416,Y210,Golden Brown,#AB784B,official-digital-chart-approximation,104|320|80,official-chart-reconciled
+Y55,Y120,Golden Champagne,#F8E1C2,official-digital-chart-approximation,168|216|320|PASTEL48|PASTEL96,official-chart-reconciled
+Y59,Y130,Marigold Yellow,#E1B97B,official-digital-chart-approximation,104|320,official-chart-reconciled
+Y515,E370,Light Walnut,#B48567,official-digital-chart-approximation,104|320,official-chart-reconciled
+Y62,E280,Sandy Beige,#F5E9D9,official-digital-chart-approximation,168|216|320|PASTEL48|PASTEL96,official-chart-reconciled
+Y69,E210,Milk Tea,#E0C6A5,official-digital-chart-approximation,168|216|320|PASTEL48|PASTEL96,official-chart-reconciled
+Y611,Y11,Dark Sand,#CBA880,official-digital-chart-approximation,120|168|216|320,official-chart-reconciled
+YR00,E010,Barely Blush,#FDEDDD,official-digital-chart-approximation,104|320|PASTEL48B|PASTEL96,official-chart-reconciled
+YR03,YR220,Pastel Blush,#F9E7D9,official-digital-chart-approximation,104|320|PASTEL48B|PASTEL96,official-chart-reconciled
+YR04,R18,Pastel Peach,#F8E6D8,official-digital-chart-approximation,120|168|216|320|SKIN24|SKIN36,official-chart-reconciled
+YR06,E090,Raw Cashew,#F6D6BF,official-digital-chart-approximation,168|216|320|PASTEL48|PASTEL96,official-chart-reconciled
+YR07,YR4,Salmon Orange,#F3BD99,official-digital-chart-approximation,120|168|216|320|48|72|PASTEL48B|PASTEL96,official-chart-reconciled
+YR015,YR172,Burnt Orange,#D47E4B,official-digital-chart-approximation,104|320,official-chart-reconciled
+YR11,YR110,Peachy Blush,#FADFCE,official-digital-chart-approximation,168|216|320|PASTEL48|PASTEL96,official-chart-reconciled
+YR17,YR120,Sunset Orange,#F1B787,official-digital-chart-approximation,120|168|216|320|72|SKIN24|SKIN36,official-chart-reconciled
+YR19,YR170,Marigold Orange,#EBAC5C,official-digital-chart-approximation,216|320|MID48|80,official-chart-reconciled
+YR111,Y10,Persimmon,#E68944,official-digital-chart-approximation,120|168|216|320,official-chart-reconciled
+YR112,YR3,Orange,#E5843F,official-digital-chart-approximation,120|168|216|320|48|72,official-chart-reconciled
+YR213,YR180,Squash Orange,#D88E47,official-digital-chart-approximation,104|320,official-chart-reconciled
+YR215,E080,Aged Cherry Wood,#B35D4E,official-digital-chart-approximation,104|320,official-chart-reconciled
+YR33,R19,Rose Cream,#F7DDD0,official-digital-chart-approximation,120|168|216|320|PASTEL48B|PASTEL96|SKIN24|SKIN36,official-chart-reconciled
+YR34,R20,Peach Cream,#F3CCBD,official-digital-chart-approximation,120|168|216|320|SKIN24|SKIN36,official-chart-reconciled
+YR39,BR3,Cinnamon,#DEA182,official-digital-chart-approximation,120|168|216|320|48|72|SKIN36,official-chart-reconciled
+YR312,E110,Light Earth Brown,#C98E6E,official-digital-chart-approximation,216|320|MID48|80,official-chart-reconciled
+YR313,BR2,Potato Brown,#B77855,official-digital-chart-approximation,120|168|216|24|320|48|72|SKIN24|SKIN36,official-chart-reconciled
+YR314,E260,Sandalwood,#A76E53,official-digital-chart-approximation,104|320,official-chart-reconciled
+YR43,R080,Pale Cherry Pink,#F9DCD4,official-digital-chart-approximation,168|216|320|PASTEL48|PASTEL96,official-chart-reconciled
+YR45,E030,Rosewater,#F3CBBF,official-digital-chart-approximation,104|320|PASTEL48B|PASTEL96,official-chart-reconciled
+YR47,R29,Dusty Peach,#EFC7BB,official-digital-chart-approximation,104|320|PASTEL48B|PASTEL96|SKIN24|SKIN36,official-chart-reconciled
+YR52,YR030,Cameo Rose,#F8E4DD,official-digital-chart-approximation,168|216|320|PASTEL48|PASTEL96|80,official-chart-reconciled
+YR55,E470,Pink Lemonade,#EECABE,official-digital-chart-approximation,168|216|320|PASTEL48|PASTEL96|80,official-chart-reconciled
+YR57,BR208,Tropical Peach,#F2B7A5,official-digital-chart-approximation,104|320|PASTEL48B|PASTEL96|SKIN36,official-chart-reconciled
+YR58,R050,Pink Sand,#F3C2B4,official-digital-chart-approximation,104|320|PASTEL48B|PASTEL96,official-chart-reconciled
+YR59,YR070,Cantaloupe,#EFB19C,official-digital-chart-approximation,168|216|320|PASTEL48|PASTEL96,official-chart-reconciled
+YR511,YR090,Pale Coral,#EA9D7F,official-digital-chart-approximation,104|320,official-chart-reconciled
+YR513,YR190,Papaya,#E17956,official-digital-chart-approximation,216|320|MID48,official-chart-reconciled
+YR515,YR5,Burnt Sienna,#C27559,official-digital-chart-approximation,120|168|216|320|48|72|SKIN24|SKIN36,official-chart-reconciled
+E05,G220,Pale Moss,#E3E5CD,official-digital-chart-approximation,168|216|320|PASTEL48|PASTEL96,official-chart-reconciled
+E06,E432,Bog Mist Green,#DAD5BF,official-digital-chart-approximation,104|320,official-chart-reconciled
+E011,E434,Pale Camo Green,#ABA994,official-digital-chart-approximation,104|320,official-chart-reconciled
+E14,YG040,Khaki Beige,#DBD0BE,official-digital-chart-approximation,168|216|320|GRAY36|PASTEL48|PASTEL96|80,official-chart-reconciled
+E17,Y250,Sage Grey,#D5CBA7,official-digital-chart-approximation,104|320,official-chart-reconciled
+E19,YG080,Dried Sage,#CCC2A7,official-digital-chart-approximation,216|320|GRAY36|MID48,official-chart-reconciled
+E22,GY173,Lime Juice,#EFE4C6,official-digital-chart-approximation,120|168|216|320|72|PASTEL48B|PASTEL96,official-chart-reconciled
+E26,Y230,Pale Celery,#E7D3AE,official-digital-chart-approximation,168|216|320|PASTEL48|PASTEL96,official-chart-reconciled
+E211,E440,Light Elm Wood,#D0B588,official-digital-chart-approximation,216|320|MID48,official-chart-reconciled
+E212,Y7,Dusty Olive,#BDA776,official-digital-chart-approximation,120|168|216|320,official-chart-reconciled
+E311,E300,Sandbar Brown,#B99F84,official-digital-chart-approximation,216|320|MID48,official-chart-reconciled
+E313,E450,Swamp Mud,#8D795E,official-digital-chart-approximation,104|320,official-chart-reconciled
+E314,E460,Military Olive,#786757,official-digital-chart-approximation,104|320,official-chart-reconciled
+E44,E160,Soft Sand,#F3D6B6,official-digital-chart-approximation,104|320|80,official-chart-reconciled
+E46,E220,Coral Sand,#EABA96,official-digital-chart-approximation,168|216|320|PASTEL48|PASTEL96,official-chart-reconciled
+E413,E310,Dark Brown,#997E69,official-digital-chart-approximation,216|320|MID48,official-chart-reconciled
+E415,BR1,Cedar brown,#8E6B57,official-digital-chart-approximation,120|168|216|320|48|72,official-chart-reconciled
+E58,E170,Fawn Brown,#C29A81,official-digital-chart-approximation,216|320|MID48,official-chart-reconciled
+E511,Y12,Chocolate Mocha,#956D63,official-digital-chart-approximation,120|168|216|320|SKIN24|SKIN36,official-chart-reconciled
+E515,Y13,Black Brown,#625350,official-digital-chart-approximation,120|168|216|320|SKIN36|80,official-chart-reconciled
+E69,E120,Russet brown,#D4AB8F,official-digital-chart-approximation,104|320,official-chart-reconciled
+E610,E060,Light Mahogany,#B87364,official-digital-chart-approximation,216|320|MID48,official-chart-reconciled
+E614,E130,Maple Syrup,#8C6057,official-digital-chart-approximation,104|320,official-chart-reconciled
+E713,R284,Red Bean,#955D5E,official-digital-chart-approximation,104|320,official-chart-reconciled
+E85,E050,Cherry Taupe,#E4C2C0,official-digital-chart-approximation,168|216|320|PASTEL48|PASTEL96,official-chart-reconciled
+E92,E380,Ash Rose,#E1D2CB,official-digital-chart-approximation,168|216|320|PASTEL48|PASTEL96,official-chart-reconciled
+E97,E400,Deep Rose Grey,#BFA29C,official-digital-chart-approximation,216|320|MID48,official-chart-reconciled
+E914,E430,Bark Brown,#80635F,official-digital-chart-approximation,104|320,official-chart-reconciled
+R012,R070,Fruit Punch,#D75E55,official-digital-chart-approximation,104|320,official-chart-reconciled
+R013,Y5,Tomato,#D36959,official-digital-chart-approximation,120|168|216|320|72,official-chart-reconciled
+R014,R2,Deep Vermilion,#BF544C,official-digital-chart-approximation,120|168|216|24|320|48|72|80,official-chart-reconciled
+R015,R3,Crimson,#AA454B,official-digital-chart-approximation,120|168|216|320|80,official-chart-reconciled
+R016,R180,Chili Red,#A73E3A,official-digital-chart-approximation,104|320|80,official-chart-reconciled
+R15,R110,Lychee Juice,#F3C2BD,official-digital-chart-approximation,168|216|320|PASTEL48|PASTEL96|80,official-chart-reconciled
+R16,R21,Light Salmon,#F4C6C6,official-digital-chart-approximation,120|168|216|320|SKIN24|SKIN36,official-chart-reconciled
+R112,R150,Reddish Pink,#DA696D,official-digital-chart-approximation,104|320|80,official-chart-reconciled
+R22,RV260,Ballet Pink,#FAE6E7,official-digital-chart-approximation,168|216|320|PASTEL48|PASTEL96|80,official-chart-reconciled
+R23,RV270,Sakura,#F8D9DF,official-digital-chart-approximation,216|320|MID48|80,official-chart-reconciled
+R25,RV300,Tender Pink,#ECABBF,official-digital-chart-approximation,104|320|PASTEL48B|PASTEL96,official-chart-reconciled
+R26,R190,Valentine Pink,#E39FB4,official-digital-chart-approximation,104|320,official-chart-reconciled
+R27,R120,Pink Satin,#DB8DA5,official-digital-chart-approximation,168|216|320|PASTEL48|PASTEL96,official-chart-reconciled
+R28,R9,Pink Carnation,#E397B1,official-digital-chart-approximation,120|168|216|320|48|72,official-chart-reconciled
+R210,R1,Deep Blush,#D38092,official-digital-chart-approximation,120|168|216|24|320|48|72|80,official-chart-reconciled
+R211,R230,Ruby,#AD4E66,official-digital-chart-approximation,104|320|80,official-chart-reconciled
+R212,R170,Mulberry,#B44D6B,official-digital-chart-approximation,104|320,official-chart-reconciled
+R213,R6,Pomegranate,#B24C61,official-digital-chart-approximation,120|168|216|320,official-chart-reconciled
+R215,R8,Morello Cherry,#944D53,official-digital-chart-approximation,120|168|216|320|48|72,official-chart-reconciled
+R38,R23,Rose Pink,#DA8AA7,official-digital-chart-approximation,120|168|216|320|80,official-chart-reconciled
+R310,RV330,Purplish Pink,#C46D8F,official-digital-chart-approximation,104|320,official-chart-reconciled
+R312,RV350,Magenta,#B6536F,official-digital-chart-approximation,104|320,official-chart-reconciled
+R46,R12,Old Rose,#D3868C,official-digital-chart-approximation,120|168|216|320|72|80,official-chart-reconciled
+R48,R200,Cherry Rose,#D16E80,official-digital-chart-approximation,216|320|MID48,official-chart-reconciled
+R410,R160,Raspberry,#CE6472,official-digital-chart-approximation,216|320|MID48|80,official-chart-reconciled
+R412,R4,Cerise,#C15169,official-digital-chart-approximation,120|168|216|320|48|72,official-chart-reconciled
+R413,R5,Amaranth,#B95369,official-digital-chart-approximation,120|168|216|24|320|48|72,official-chart-reconciled
+R50,R242,Orchid Wisp,#F8E7ED,official-digital-chart-approximation,104|320|PASTEL48B|PASTEL96,official-chart-reconciled
+R54,R250,Lavender Fog,#E1C7D2,official-digital-chart-approximation,168|216|320|PASTEL48|PASTEL96,official-chart-reconciled
+R56,R270,Puce,#D3AFB9,official-digital-chart-approximation,104|320,official-chart-reconciled
+R57,R280,Rose Dust,#C0859B,official-digital-chart-approximation,216|320|MID48,official-chart-reconciled
+R59,R240,Wine Berry,#9A5568,official-digital-chart-approximation,104|320,official-chart-reconciled
+R513,R290,Deep Wine,#90545E,official-digital-chart-approximation,104|320,official-chart-reconciled
+R514,R7,Prune Juice,#8B5062,official-digital-chart-approximation,120|168|216|320|48|72,official-chart-reconciled
+R69,R282,Dark Mauve,#9D7478,official-digital-chart-approximation,104|320,official-chart-reconciled
+R612,R340,Raisin,#805C66,official-digital-chart-approximation,104|320,official-chart-reconciled
+R615,R350,Black Grape,#6B5A64,official-digital-chart-approximation,104|320|80,official-chart-reconciled
+RV01,RV010,Water Lily,#FDF4F9,official-digital-chart-approximation,104|320|PASTEL48B|PASTEL96|80,official-chart-reconciled
+RV04,RV030,Light Orchid,#F0C5D9,official-digital-chart-approximation,168|216|320|PASTEL48|PASTEL96,official-chart-reconciled
+RV05,RV280,Pink Pearl,#F0BAD2,official-digital-chart-approximation,168|216|320|PASTEL48|PASTEL96,official-chart-reconciled
+RV08,R10,Pastel Pink,#E396B8,official-digital-chart-approximation,120|168|216|24|320|48|72|80,official-chart-reconciled
+RV09,RV070,Disco Pink,#E17EAA,official-digital-chart-approximation,216|320|MID48,official-chart-reconciled
+RV17,R22,Pink,#EBA8B9,official-digital-chart-approximation,120|168|216|320,official-chart-reconciled
+RV18,R14,Bubblegum,#E696B3,official-digital-chart-approximation,120|168|216|320|80,official-chart-reconciled
+RV19,R15,Dahlia Pink,#E38BB1,official-digital-chart-approximation,120|168|216|320,official-chart-reconciled
+RV111,RP6,Hot Pink,#D6558E,official-digital-chart-approximation,120|168|216|320|72,official-chart-reconciled
+RV23,RV130,Pink Wisp,#F4DCE9,official-digital-chart-approximation,104|320|PASTEL48B|PASTEL96,official-chart-reconciled
+RV25,RV180,Rosy Lilac,#E7B7CF,official-digital-chart-approximation,168|216|320|PASTEL48|PASTEL96,official-chart-reconciled
+RV28,RV200,Hibiscus Pink,#CB85A9,official-digital-chart-approximation,216|320|MID48,official-chart-reconciled
+RV29,RV320,Plum Pink,#C7759B,official-digital-chart-approximation,216|320|MID48,official-chart-reconciled
+RV212,RP1,Rich Raspberry,#CE347D,official-digital-chart-approximation,120|168|216|320|48|72,official-chart-reconciled
+RV33,RV160,Thistle,#EAD2E2,official-digital-chart-approximation,168|216|320|PASTEL48|PASTEL96,official-chart-reconciled
+RV34,V020,Faded Lilac,#ECD1E4,official-digital-chart-approximation,168|216|320|PASTEL48|PASTEL96|80,official-chart-reconciled
+RV35,V150,Bright Lilac,#E3C3DA,official-digital-chart-approximation,104|320|PASTEL48B|PASTEL96,official-chart-reconciled
+RV39,RV080,Bright Fuchsia,#D2709F,official-digital-chart-approximation,216|320|MID48,official-chart-reconciled
+RV310,RV100,Fuchsia,#C55D92,official-digital-chart-approximation,104|320,official-chart-reconciled
+RV311,P2,Pansy,#B9478C,official-digital-chart-approximation,120|168|216|24|320|48|72,official-chart-reconciled
+RV314,P1,Grape Juice,#944171,official-digital-chart-approximation,120|168|216|320|48|72,official-chart-reconciled
+RV316,R16,Grape Jelly,#7A4279,official-digital-chart-approximation,120|168|216|320|80,official-chart-reconciled
+RV57,V160,Dark Lilac,#D1A9CB,official-digital-chart-approximation,216|320|MID48,official-chart-reconciled
+RV514,RV240,Violet Merlot,#925D79,official-digital-chart-approximation,104|320,official-chart-reconciled
+RV515,RV250,Ripe Mulberry,#845172,official-digital-chart-approximation,104|320,official-chart-reconciled
+V08,V050,Light Violet,#A888B9,official-digital-chart-approximation,104|320,official-chart-reconciled
+V010,P4,Faded Violet,#9277AA,official-digital-chart-approximation,120|168|216|24|320|48|72,official-chart-reconciled
+V013,V210,Violet,#85598E,official-digital-chart-approximation,104|320,official-chart-reconciled
+V015,V080,Deep Violet,#846F8E,official-digital-chart-approximation,104|320,official-chart-reconciled
+V13,R11,Greyed Lavender,#DFD3E7,official-digital-chart-approximation,120|168|216|320|48|72|80,official-chart-reconciled
+V14,V030,Pale Purple,#CEB7D3,official-digital-chart-approximation,168|216|320|PASTEL48|PASTEL96,official-chart-reconciled
+V18,P3,Bright Lavender,#D5B0CF,official-digital-chart-approximation,120|168|216|24|320|48|72,official-chart-reconciled
+V112,V070,Vivid Violet,#A06BA3,official-digital-chart-approximation,104|320|80,official-chart-reconciled
+V22,V230,Lavender Wisp,#DCD3E8,official-digital-chart-approximation,168|216|320|PASTEL48|PASTEL96,official-chart-reconciled
+V29,V060,Dull Violet,#9185AD,official-digital-chart-approximation,216|320|MID48,official-chart-reconciled
+V216,R17,Morning Glory,#5A4D95,official-digital-chart-approximation,120|168|216|320,official-chart-reconciled
+V32,V322,Icy Periwinkle,#E3E9F5,official-digital-chart-approximation,104|320|PASTEL48B|PASTEL96,official-chart-reconciled
+V34,V330,Periwinkle,#DBD9EE,official-digital-chart-approximation,104|320|PASTEL48B|PASTEL96,official-chart-reconciled
+V38,R24,Deep Periwinkle,#B0AED3,official-digital-chart-approximation,120|168|216|320|PASTEL48B|PASTEL96,official-chart-reconciled
+V46,V250,Lavender,#B0A5CD,official-digital-chart-approximation,216|320|MID48,official-chart-reconciled
+V412,V270,Lobelia,#9B8BBC,official-digital-chart-approximation,216|320|MID48,official-chart-reconciled
+V414,V320,Electric Indigo,#695F9B,official-digital-chart-approximation,104|320,official-chart-reconciled
+V416,P5,Deep Purple,#4A3F81,official-digital-chart-approximation,120|168|216|24|320|48|72,official-chart-reconciled
+BV05,B340,Cornflower,#A4C1E1,official-digital-chart-approximation,168|216|320|PASTEL48|PASTEL96|80,official-chart-reconciled
+BV08,B350,Havelock Blue,#84A4CD,official-digital-chart-approximation,216|320|MID48,official-chart-reconciled
+BV013,B380,French Ultramarine,#3F5A9F,official-digital-chart-approximation,216|320|MID48,official-chart-reconciled
+BV015,B440,Deep Ultramarine,#47549A,official-digital-chart-approximation,104|320,official-chart-reconciled
+BV15,V340,Dusty Periwinkle,#C0C5D8,official-digital-chart-approximation,104|320,official-chart-reconciled
+BV115,V450,Shadow Blue,#707190,official-digital-chart-approximation,104|320,official-chart-reconciled
+BV26,R25,Pale Blue Violet,#B4B7D8,official-digital-chart-approximation,120|168|216|320|PASTEL48B|PASTEL96|80,official-chart-reconciled
+BV28,V370,Bluebonnet,#6C7DB5,official-digital-chart-approximation,216|320|MID48,official-chart-reconciled
+BV29,R13,Iris,#6471A5,official-digital-chart-approximation,120|168|216|320|72,official-chart-reconciled
+BV210,V390,Blueberry,#525D9D,official-digital-chart-approximation,104|320,official-chart-reconciled
+BV31,BG3,Cloud Blue,#E3E8EC,official-digital-chart-approximation,120|168|216|320|72|PASTEL48B|PASTEL96,official-chart-reconciled
+BV32,B220,Pale Sky Blue,#DAECF0,official-digital-chart-approximation,168|216|320|PASTEL48|PASTEL96,official-chart-reconciled
+BV35,B120,Arctic Blue,#B9D6E6,official-digital-chart-approximation,168|216|320|PASTEL48|PASTEL96|80,official-chart-reconciled
+BV38,PB1,Sky Blue,#8FB5D9,official-digital-chart-approximation,120|168|216|320|48|72|PASTEL48B|PASTEL96,official-chart-reconciled
+BV310,PB2,Brilliant Blue,#5382B6,official-digital-chart-approximation,120|168|216|24|320|48|72,official-chart-reconciled
+BV311,B180,Royal Blue,#2063A7,official-digital-chart-approximation,104|320,official-chart-reconciled
+BV312,B190,Deep Royal Blue,#1F62A6,official-digital-chart-approximation,104|320|80,official-chart-reconciled
+BV314,PB3,Lapis Lazuli,#486E9F,official-digital-chart-approximation,120|168|216|320,official-chart-reconciled
+BV315,PB4,Cobalt Blue,#366792,official-digital-chart-approximation,120|168|216|320,official-chart-reconciled
+BV48,B260,Distressed Denim,#9DB5CD,official-digital-chart-approximation,216|320|MID48,official-chart-reconciled
+BV414,B270,Denim Blue,#6D92B1,official-digital-chart-approximation,104|320,official-chart-reconciled
+BV415,B290,Antwerp Blue,#4580A0,official-digital-chart-approximation,216|320|MID48,official-chart-reconciled
+BV58,B140,Crystal Blue,#8BC0E0,official-digital-chart-approximation,216|320|MID48,official-chart-reconciled
+BV514,PB5,Vintage Navy,#516A93,official-digital-chart-approximation,120|168|216|320,official-chart-reconciled
+B02,BG4,Light Minty Blue,#C3E2E5,official-digital-chart-approximation,120|168|216|320|72|PASTEL48B|PASTEL96|80,official-chart-reconciled
+B03,B030,Frost,#C8DCE3,official-digital-chart-approximation,168|216|320|PASTEL48|PASTEL96,official-chart-reconciled
+B05,B050,Robin Egg Blue,#B2D6E2,official-digital-chart-approximation,168|216|320|PASTEL48|PASTEL96,official-chart-reconciled
+B06,B110,Light Cerulean,#90CDDF,official-digital-chart-approximation,104|320|PASTEL48B|PASTEL96|80,official-chart-reconciled
+B08,PB7,Cotton Candy Blue,#87C4D6,official-digital-chart-approximation,120|168|216|24|320|48|72,official-chart-reconciled
+B09,B070,Tahitian Blue,#61B2CD,official-digital-chart-approximation,216|320|MID48|80,official-chart-reconciled
+B015,B090,Celadon Blue,#06769C,official-digital-chart-approximation,104|320,official-chart-reconciled
+B111,PB8,Pool Blue,#2197C9,official-digital-chart-approximation,120|168|216|24|320|48|72,official-chart-reconciled
+B112,B080,Process Blue,#138EBA,official-digital-chart-approximation,104|320,official-chart-reconciled
+B114,B64,Cerulean Blue,#177696,official-digital-chart-approximation,120|168|216|320|72|80,official-chart-reconciled
+B115,PB6,Classic Blue,#0D5E95,official-digital-chart-approximation,120|168|216|320|48|72,official-chart-reconciled
+B21,MG020,Porcelain Blue,#E3F1F1,official-digital-chart-approximation,168|216|320|GRAY36|PASTEL48|PASTEL96,official-chart-reconciled
+B27,MG030,Fog Blue,#C4D6E0,official-digital-chart-approximation,104|320|80,official-chart-reconciled
+B28,B250,Smoke Blue,#AFCCE0,official-digital-chart-approximation,168|216|320|PASTEL48|PASTEL96,official-chart-reconciled
+B310,BGII03,Blue Dusk,#AEC5CD,official-digital-chart-approximation,120|168|216|320|GRAY36|PASTEL48B|PASTEL96,official-chart-reconciled
+B311,MG060,Stone Blue,#94B5C4,official-digital-chart-approximation,216|320|GRAY36|MID48,official-chart-reconciled
+B315,PB11,Deep Cerulean,#4E7D8F,official-digital-chart-approximation,120|168|216|320,official-chart-reconciled
+B411,BGII05,Rich Slate Blue,#7794A4,official-digital-chart-approximation,120|168|216|320|GRAY36,official-chart-reconciled
+B412,MG100,Gunmetal Blue,#627F8D,official-digital-chart-approximation,104|320,official-chart-reconciled
+B415,BGII09,Stormy Night,#4C5A65,official-digital-chart-approximation,120|168|216|320|GRAY36|80,official-chart-reconciled
+BG04,G322,Sea Spray,#BADBE0,official-digital-chart-approximation,104|320|PASTEL48B|PASTEL96|80,official-chart-reconciled
+BG05,BG68,Light Sea Blue,#A7D4D9,official-digital-chart-approximation,120|168|216|320,official-chart-reconciled
+BG09,G326,Aquamarine,#89C7C6,official-digital-chart-approximation,104|320|PASTEL48B|PASTEL96|80,official-chart-reconciled
+BG011,G500,Teal,#21A6AB,official-digital-chart-approximation,104|320|80,official-chart-reconciled
+BG19,G324,Sea Blue,#8ECACA,official-digital-chart-approximation,104|320,official-chart-reconciled
+BG114,PB9,Faded Teal,#5FB2B8,official-digital-chart-approximation,120|168|216|24|320|48|72,official-chart-reconciled
+BG21,G320,Mint Whisp,#E7F1E9,official-digital-chart-approximation,104|320|PASTEL48B|PASTEL96|80,official-chart-reconciled
+BG24,G420,Sea Glass Blue,#C5DECB,official-digital-chart-approximation,168|216|320|PASTEL48|PASTEL96,official-chart-reconciled
+BG211,G360,Spearmint,#7BBDA2,official-digital-chart-approximation,216|320|MID48|80,official-chart-reconciled
+BG212,G4,Bright Pine Green,#3DAA8D,official-digital-chart-approximation,120|168|216|320|72,official-chart-reconciled
+BG215,BG8,Dark Pine Green,#168B78,official-digital-chart-approximation,120|168|216|320,official-chart-reconciled
+BG310,G340,Seafoam Green,#AED8CE,official-digital-chart-approximation,168|216|320|PASTEL48|PASTEL96|80,official-chart-reconciled
+BG311,PB10,Turquoise,#52B2A1,official-digital-chart-approximation,120|168|216|24|320|48|72,official-chart-reconciled
+BG314,BG6,Peacock Green,#048984,official-digital-chart-approximation,120|168|216|320,official-chart-reconciled
+BG315,BG7,Castleton Green,#2F8079,official-digital-chart-approximation,120|168|216|320,official-chart-reconciled
+G012,G330,Mineral Green,#9DBFB1,official-digital-chart-approximation,104|320|80,official-chart-reconciled
+G013,BG5,Muted Turquoise,#80AEAC,official-digital-chart-approximation,120|168|216|320|72,official-chart-reconciled
+G112,G9,Pale Cobalt Green,#94B6A6,official-digital-chart-approximation,120|168|216|320|72,official-chart-reconciled
+G113,G6,Dusty Jade Green,#71A28F,official-digital-chart-approximation,120|168|216|320|72,official-chart-reconciled
+G114,G5,Aged Pine Green,#639387,official-digital-chart-approximation,120|168|216|320|48|72,official-chart-reconciled
+G24,G410,Celadon,#C4D2C1,official-digital-chart-approximation,104|320|PASTEL48B|PASTEL96|80,official-chart-reconciled
+G210,G490,Sea Green,#7DB294,official-digital-chart-approximation,104|320,official-chart-reconciled
+G34,G120,Pale Green,#CDE4CA,official-digital-chart-approximation,168|216|320|PASTEL48|PASTEL96|80,official-chart-reconciled
+G36,G8,Glass Green,#91C499,official-digital-chart-approximation,120|168|216|24|320|48|72|PASTEL48B|PASTEL96,official-chart-reconciled
+G310,G2,Shamrock Green,#6AA974,official-digital-chart-approximation,120|168|216|24|320|48|72,official-chart-reconciled
+G311,G3,Jade Green,#5DB180,official-digital-chart-approximation,120|168|216|320,official-chart-reconciled
+G312,G1,Emerald Green,#25936E,official-digital-chart-approximation,120|168|216|24|320|48|72|80,official-chart-reconciled
+G313,G390,Green,#2A7F5E,official-digital-chart-approximation,104|320,official-chart-reconciled
+G315,BG1,Dark Emerald,#1F7A6B,official-digital-chart-approximation,120|168|216|320|48|72,official-chart-reconciled
+G316,BG2,Deep Jade Green,#356F63,official-digital-chart-approximation,120|168|216|320,official-chart-reconciled
+G41,G110,Peppermint,#D9E9CF,official-digital-chart-approximation,104|320|PASTEL48B|PASTEL96,official-chart-reconciled
+G43,GY172,Vintage Pale Green,#DAE6CE,official-digital-chart-approximation,120|168|216|320|72|PASTEL48B|PASTEL96,official-chart-reconciled
+G44,G440,Sea Glass Green,#BCDAB8,official-digital-chart-approximation,216|320|MID48|80,official-chart-reconciled
+G47,G140,Spring Green,#A6CE90,official-digital-chart-approximation,168|216|320|PASTEL48|PASTEL96|80,official-chart-reconciled
+G49,GY1,Sour Apple,#ACC88E,official-digital-chart-approximation,120|168|216|320|48|72|PASTEL48B|PASTEL96,official-chart-reconciled
+G410,GY2,Grass Green,#93B568,official-digital-chart-approximation,120|168|216|24|320|48|72,official-chart-reconciled
+YG06,GY7,Sugarcane,#DBDFA4,official-digital-chart-approximation,120|168|216|320|72|PASTEL48B|PASTEL96|80,official-chart-reconciled
+YG07,G050,Honeydew Melon,#D9DC8F,official-digital-chart-approximation,104|320|PASTEL48B|PASTEL96,official-chart-reconciled
+YG012,GY4,Yellow Green,#CAC976,official-digital-chart-approximation,120|168|216|320|48|72|80,official-chart-reconciled
+YG015,GY42,Dark Olive,#8D8753,official-digital-chart-approximation,120|168|216|320,official-chart-reconciled
+YG111,G060,Celery,#DFD78C,official-digital-chart-approximation,216|320|MID48,official-chart-reconciled
+YG112,G070,Lemon Lime,#DED56E,official-digital-chart-approximation,216|320|MID48,official-chart-reconciled
+YG113,G080,Pear Green,#CFC651,official-digital-chart-approximation,104|320,official-chart-reconciled
+YG29,G260,Apple Green,#B6C079,official-digital-chart-approximation,104|320,official-chart-reconciled
+YG211,GY5,Edamame,#ACB655,official-digital-chart-approximation,120|168|216|320|48|72,official-chart-reconciled
+YG212,GY8,Guacamole,#9C9350,official-digital-chart-approximation,120|168|216|320|72,official-chart-reconciled
+YG215,G300,Thatch Green,#8C8568,official-digital-chart-approximation,104|320|80,official-chart-reconciled
+YG36,G240,Beige Green,#BBC7A3,official-digital-chart-approximation,216|320|MID48|80,official-chart-reconciled
+YG312,G270,Artichoke Green,#ABB880,official-digital-chart-approximation,104|320,official-chart-reconciled
+YG413,G470,Fern Green,#7B9B6C,official-digital-chart-approximation,216|320|MID48,official-chart-reconciled
+YG414,GY43,Dark Fern Green,#698868,official-digital-chart-approximation,120|168|216|320,official-chart-reconciled
+YG415,G7,Cascade Green,#5D7165,official-digital-chart-approximation,120|168|216|320,official-chart-reconciled
+YG510,GY3,Bud Green,#ACC061,official-digital-chart-approximation,120|168|216|320|48|72,official-chart-reconciled
+YG66,G130,Fresh Green,#CFE0AC,official-digital-chart-approximation,104|320|PASTEL48B|PASTEL96,official-chart-reconciled
+YG610,G170,Bright Lime,#99C25A,official-digital-chart-approximation,216|320|MID48,official-chart-reconciled
+YG611,G190,Mantis Green,#8BB85B,official-digital-chart-approximation,216|320|MID48|80,official-chart-reconciled
+CG01,CG020,Cloud Grey,#EEEEEE,official-digital-chart-approximation,168|216|320|GRAY36|PASTEL48|PASTEL96|80,official-chart-reconciled
+CG02,CG030,Light Grey,#E7E7E9,official-digital-chart-approximation,104|320|GRAY36|PASTEL48B|PASTEL96,official-chart-reconciled
+CG17,CG5,Cool Grey,#A0A4AD,official-digital-chart-approximation,120|168|216|320|72|GRAY36,official-chart-reconciled
+CG18,CGII04,Icy Grey,#9BA4AD,official-digital-chart-approximation,120|168|216|24|320|48|72|GRAY36,official-chart-reconciled
+CG24,CG050,Grey,#BBBFBE,official-digital-chart-approximation,168|216|320|PASTEL48|PASTEL96,official-chart-reconciled
+CG25,NG03,Deep Grey,#A9ABAA,official-digital-chart-approximation,120|168|216|320|GRAY36,official-chart-reconciled
+CG28,CG070,Web Grey,#7E8386,official-digital-chart-approximation,216|320|GRAY36|MID48,official-chart-reconciled
+BGY00,BG050,Cashmere Grey,#D7DDDD,official-digital-chart-approximation,168|216|320|GRAY36|PASTEL48|PASTEL96,official-chart-reconciled
+BGY02,BG9,Pigeon Grey,#B9C3C5,official-digital-chart-approximation,120|168|216|320|PASTEL48B|PASTEL96,official-chart-reconciled
+BGY13,GG060,Seagull Grey,#9FA7AA,official-digital-chart-approximation,104|320|GRAY36,official-chart-reconciled
+BGY15,GG5,Blue Steel Grey,#909E9F,official-digital-chart-approximation,120|168|216|320|72|GRAY36,official-chart-reconciled
+BGY18,GG9,Graphite Grey,#727A7C,official-digital-chart-approximation,120|168|216|320|GRAY36,official-chart-reconciled
+BGY24,CGII07,Storm Grey,#738088,official-digital-chart-approximation,120|168|216|24|320|48|72|GRAY36,official-chart-reconciled
+BGY25,CGII08,Cracked Pepper,#6B757E,official-digital-chart-approximation,120|168|216|320,official-chart-reconciled
+BGY35,CGII09,Iron Grey,#686C77,official-digital-chart-approximation,120|168|216|320|GRAY36,official-chart-reconciled
+BGY38,NG09,Charcoal Grey,#52555A,official-digital-chart-approximation,120|168|216|320|GRAY36,official-chart-reconciled
+YGY02,RG030,Abalone Grey,#E5E0DA,official-digital-chart-approximation,168|216|320|GRAY36|PASTEL48|PASTEL96,official-chart-reconciled
+YGY05,RG050,Dovetail Grey,#BFB4B2,official-digital-chart-approximation,104|320,official-chart-reconciled
+YGY11,WG01,Collingwood Grey,#D5CCC3,official-digital-chart-approximation,120|168|216|320|48|72|GRAY36|PASTEL48B|PASTEL96|80,official-chart-reconciled
+YGY13,WG050,Oyster Grey,#DBD9CC,official-digital-chart-approximation,168|216|320|GRAY36|PASTEL48|PASTEL96,official-chart-reconciled
+YGY17,WG070,Platinum Grey,#BFB7AC,official-digital-chart-approximation,104|320,official-chart-reconciled
+YGY18,WG090,Stone Grey,#948B84,official-digital-chart-approximation,104|320,official-chart-reconciled
+WG01,RG110,Light Lavender,#DFD6DB,official-digital-chart-approximation,168|216|320|GRAY36|PASTEL48|PASTEL96,official-chart-reconciled
+WG04,RG120,Icy Lavender,#D8D2D4,official-digital-chart-approximation,168|216|320|GRAY36|PASTEL48|PASTEL96,official-chart-reconciled
+WG06,RG150,Star Dust,#B2A8B0,official-digital-chart-approximation,216|320|GRAY36|MID48,official-chart-reconciled
+WG08,RG080,Heathered Grape,#92858C,official-digital-chart-approximation,104|320,official-chart-reconciled
+WG10,CGII00,Porcelain,#F5F5F3,official-digital-chart-approximation,120|168|216|320|48|72|GRAY36|PASTEL48B|PASTEL96,official-chart-reconciled
+WG26,WG3,Silver Grey,#BDB5B3,official-digital-chart-approximation,120|168|216|320|72|80,official-chart-reconciled
+WG27,WG4,Antique Silver,#ABA3A0,official-digital-chart-approximation,120|168|216|320|72|GRAY36,official-chart-reconciled
+WG37,WG09,Dark Charcoal,#636162,official-digital-chart-approximation,120|168|216|320|GRAY36,official-chart-reconciled
+WG38,WG130,Caviar,#545557,official-digital-chart-approximation,104|320,official-chart-reconciled
+GG03,GG1,Silver Cloud,#D3DFDD,official-digital-chart-approximation,120|168|216|320|72|GRAY36|PASTEL48B|PASTEL96,official-chart-reconciled
+GG05,GG3,Evergreen Fog,#9CABA8,official-digital-chart-approximation,120|168|216|320|72|GRAY36,official-chart-reconciled
+GG07,GG110,Steel Grey,#88898B,official-digital-chart-approximation,104|320,official-chart-reconciled
+GG10,CG2,Soft Cool Grey,#D6D7D9,official-digital-chart-approximation,120|168|216|320|72|GRAY36|PASTEL48B|PASTEL96,official-chart-reconciled
+GG11,BG060,Fog Grey,#BDBEC2,official-digital-chart-approximation,104|320,official-chart-reconciled
+GG12,BG070,Pastel Icy Grey,#ACBABD,official-digital-chart-approximation,216|320|GRAY36|MID48,official-chart-reconciled
+GG15,NG07,Dark Neutral Grey,#5F646A,official-digital-chart-approximation,120|168|216|320|80,official-chart-reconciled
+GG16,NG060,Dark Anchor Grey,#696D71,official-digital-chart-approximation,120|168|216|320,official-chart-reconciled
+GG24,GG020,Wispy Grey,#D1D3CE,official-digital-chart-approximation,168|216|320|GRAY36|PASTEL48|PASTEL96,official-chart-reconciled
+GG25,GG040,Pilgrim Haze,#B8C3BD,official-digital-chart-approximation,104|320,official-chart-reconciled
+FY00,FY010,Fluorescent Yellow,#E1DE59,official-digital-chart-approximation,104|320,official-chart-reconciled
+FY01,FY020,Fluorescent Orange,#E78D3F,official-digital-chart-approximation,104|320,official-chart-reconciled
+FY02,FY030,Fluorescent Red,#DC6964,official-digital-chart-approximation,104|320,official-chart-reconciled
+FY04,FY050,Fluorescent Violet,#797CB3,official-digital-chart-approximation,104|320,official-chart-reconciled
+120,120,Black,#2A2C29,official-digital-chart-approximation,120|168|216|24|320|48|72|80,official-chart-reconciled
+E47,YR209,Camel,#DCB58E,official-digital-chart-approximation,SKIN24|SKIN36,official-chart-reconciled
+E615,YR91,Cherry Cola,#7C5148,official-digital-chart-approximation,SKIN24|SKIN36,official-chart-reconciled
+YR02,WG0.5,Peach Silk,#FCE9DB,official-digital-chart-approximation,GRAY36|SKIN24|SKIN36,official-chart-reconciled
+YR37,YR20,Roasted Cashew,#E8B389,official-digital-chart-approximation,SKIN24|SKIN36|80,official-chart-reconciled
+E49,Y145,Honey Brown,#D6AA8F,official-digital-chart-approximation,SKIN24|SKIN36,official-chart-reconciled
+E75,R26,Light Rose Taupe,#E1B5AA,official-digital-chart-approximation,SKIN24|SKIN36|80,official-chart-reconciled
+YR38,YR107,Burnt Ochre,#DFA57F,official-digital-chart-approximation,SKIN24|SKIN36|80,official-chart-reconciled
+E711,R27,Old Mahogany,#A77C75,official-digital-chart-approximation,SKIN24|SKIN36,official-chart-reconciled
+YR09,YR7,Sandstone,#EAA16E,official-digital-chart-approximation,SKIN24|SKIN36,official-chart-reconciled
+E513,YR95,Taupe Brown,#827066,official-digital-chart-approximation,SKIN24|SKIN36,official-chart-reconciled
+E81,R30,Spanish Pink,#F4DBD6,official-digital-chart-approximation,SKIN24|SKIN36|80,official-chart-reconciled
+E66,YR148,Light Fawn,#C7A490,official-digital-chart-approximation,SKIN24|SKIN36,official-chart-reconciled
+E814,R28,Caput Mortuum,#816863,official-digital-chart-approximation,SKIN24|SKIN36,official-chart-reconciled
+E612,YR10,Brick Brown,#A47667,official-digital-chart-approximation,SKIN24|SKIN36,official-chart-reconciled
+Y210,YR34,Pumpkin Yellow,#DF9B46,official-digital-chart-approximation,SKIN36,official-chart-reconciled
+YR29,YR8,Grapefruit,#E7936F,official-digital-chart-approximation,SKIN36,official-chart-reconciled
+Y43,YR212,Warm Beige,#F4E0C5,official-digital-chart-approximation,SKIN36,official-chart-reconciled
+E59,YR9,Chestnut,#AA7661,official-digital-chart-approximation,SKIN36,official-chart-reconciled
+Y48,YR6,Light Apricot,#E5B479,official-digital-chart-approximation,SKIN36,official-chart-reconciled
+E514,YR92,Dark Chocolate,#78655F,official-digital-chart-approximation,SKIN36,official-chart-reconciled
+YR25,YR205,Powder Orange,#F0B396,official-digital-chart-approximation,SKIN36|80,official-chart-reconciled
+E111,YG100,Pewter Green,#BBAB94,official-digital-chart-approximation,GRAY36,official-chart-reconciled
+YR05,E020,Cotton Pearl,#F9E2D4,official-digital-chart-approximation,PASTEL48B|PASTEL96,official-chart-reconciled
+YR56,R090,Light Apricot Pink,#F2CCC1,official-digital-chart-approximation,PASTEL48B|PASTEL96,official-chart-reconciled

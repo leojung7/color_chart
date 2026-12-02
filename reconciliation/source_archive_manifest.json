@@ -1,0 +1,36 @@
+{
+  "outerArchive": "Downloads(2).zip",
+  "nestedArchives": [
+    {
+      "name": "ohuhu-a4-honolulu.zip",
+      "family": "Honolulu / Honolulu B A4 stickers",
+      "files": 15
+    },
+    {
+      "name": "ohuhu-a4-oahu-kaala.zip",
+      "family": "Oahu / Kaala A4 stickers",
+      "files": 16
+    },
+    {
+      "name": "ohuhu-comparison.zip",
+      "family": "Official comparison charts",
+      "files": 31
+    },
+    {
+      "name": "ohuhu-us-honolulu.zip",
+      "family": "Honolulu / Honolulu B US Letter stickers",
+      "files": 15
+    },
+    {
+      "name": "ohuhu-us-oahu-kaala.zip",
+      "family": "Oahu / Kaala US Letter stickers",
+      "files": 16
+    }
+  ],
+  "totalFiles": 93,
+  "catalogFamily": "Honolulu / Honolulu B only",
+  "separateFamilies": [
+    "Oahu",
+    "Kaala"
+  ]
+}

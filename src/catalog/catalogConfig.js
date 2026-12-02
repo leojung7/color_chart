@@ -1,11 +1,23 @@
 export const MAX_PALETTES = 100;
 
 export const availableSets = [
-    { id: "320", label: "320 Master Set" }, { id: "216", label: "216 Set" },
-    { id: "168", label: "168 Set" }, { id: "120", label: "120 Set" },
-    { id: "104", label: "104 Set" }, { id: "80", label: "80 Set" },
-    { id: "48", label: "48 Set" }, { id: "PASTEL48", label: "48 Pastels" },
-    { id: "MID48", label: "48 Mid-Tones" }, { id: "SKIN36", label: "36 Skin Tones" }
+    { id: "ALL", label: "All 344 Official Colors" },
+    { id: "320", label: "Honolulu 320 Basic" },
+    { id: "216", label: "Honolulu 216" },
+    { id: "168", label: "Honolulu 168" },
+    { id: "120", label: "Honolulu 120" },
+    { id: "104", label: "Honolulu 104" },
+    { id: "72", label: "Honolulu 72" },
+    { id: "48", label: "Honolulu 48 Basic" },
+    { id: "24", label: "Honolulu 24 Basic" },
+    { id: "PASTEL96", label: "Honolulu 96 Pastel" },
+    { id: "PASTEL48", label: "48 Pastel — Sweetness" },
+    { id: "PASTEL48B", label: "New 48 Pastel — Blossoming" },
+    { id: "MID48", label: "48 Mid-tone" },
+    { id: "SKIN24", label: "24 Skin Tone" },
+    { id: "SKIN36", label: "36 Skin Tone" },
+    { id: "GRAY36", label: "36 Gray Tone" },
+    { id: "80", label: "Legacy 80 (not on official index)" }
 ];
 
 export const familyTitles = {

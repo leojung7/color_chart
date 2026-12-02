@@ -1,0 +1,128 @@
+﻿legacy_id,legacy_code,legacy_old_code,legacy_name,legacy_sets,legacy_hex
+honolulu-b-0,0,0,Colorless Blender,320|216|168|120|80|PASTEL48|MID48|SKIN36,#FFFFFF
+honolulu-b-r02,R02,R130,Rose Madder,320|216|168|120|80|PASTEL48|SKIN36,#F9C5C4
+honolulu-b-r03,R03,R140,Pinkish Vanilla,320|216|168|120|80|SKIN36,#F6B0AE
+honolulu-b-r07,R07,R210,Prawn,320|216|168|120,#D62828
+honolulu-b-r08,R08,R220,Carmine,320|216|168|120,#BA181B
+honolulu-b-r11,R11,R270,Dark Red,320|216|168|120,#660708
+honolulu-b-r19,R19,R1,Vermilion,320|216|168|120,#E63946
+honolulu-b-r20,R20,R2,Lipstick Red,320|216|168|120,#D90429
+honolulu-b-r21,R21,R3,Rose Red,320|216|168|120,#C9184A
+honolulu-b-r24,R24,R4,Rouge,320|216|168|120|MID48,#FF4D6D
+honolulu-b-r29,R29,R9,Light Salmon Pink,320|216|168|120,#FFB3C1
+honolulu-b-r30,R30,R13,Begonia,320|216|168|120|MID48,#FF758F
+honolulu-b-yr08,YR08,YR70,Apricot,320|216|168|120,#F8961E
+honolulu-b-yr14,YR14,YR130,Macadamia Nut,320|216|168|120|SKIN36,#FAEDCD
+honolulu-b-yr15,YR15,YR140,Light Reddish Yellow,320|216|168|120|SKIN36,#F6BD60
+honolulu-b-yr16,YR16,YR150,Yellowish Skin Pink,320|216|168|120|SKIN36,#F7EDE2
+honolulu-b-yr20,YR20,YR190,Light Orange,320|216|168,#FF9E00
+honolulu-b-yr21,YR21,YR200,Fruit Pink,320|216|168|SKIN36,#FCD5CE
+honolulu-b-yr22,YR22,YR210,Barley Beige,320|216|168|SKIN36,#E6CCB2
+honolulu-b-yr24,YR24,YR230,Soft Sun,320|216|168|SKIN36,#EDE0D4
+honolulu-b-yr27,YR27,YR270,Tea Rose,320|216|168,#F4ACB7
+honolulu-b-yr28,YR28,YR280,Flesh Pink,320|216|168,#F28482
+honolulu-b-y01,Y01,Y020,Yellow Fluorite,320|216|168,#FFFFFC
+honolulu-b-y04,Y04,Y060,Acacia,320|216|168,#FEE440
+honolulu-b-y10,Y10,Y130,Buttercup Yellow,320|216|168,#FFE6A7
+honolulu-b-y15,Y15,Y190,Maize,320|216|168,#F4D35E
+honolulu-b-y16,Y16,Y200,Honey,320|216|168,#EE964B
+honolulu-b-y20,Y20,Y240,Light Camel,320|216|168,#DDB892
+honolulu-b-yg08,YG08,GY10,Anise,320|216|168,#D9ED92
+honolulu-b-yg09,YG09,GY11,New Leaf,320|216|168,#99D98C
+honolulu-b-yg10,YG10,GY12,Celadon Green,320|216|168|MID48,#76C893
+honolulu-b-yg12,YG12,GY14,Cobalt Green,320|216|168|MID48,#52B788
+honolulu-b-yg14,YG14,GY16,Moss,320|216|168|MID48,#588157
+honolulu-b-yg15,YG15,GY17,Putty,320|216|168|MID48,#DAD7CD
+honolulu-b-yg16,YG16,GY18,Greyish Yellow,320|216|168|MID48,#A3B18A
+honolulu-b-yg17,YG17,GY19,Pale Olive,320|216|168|MID48,#6B705C
+honolulu-b-yg18,YG18,GY20,Spanish Olive,320|216|168,#582F0E
+honolulu-b-yg19,YG19,GY21,Marine Green,320|216|168,#333D29
+honolulu-b-g01,G01,G010,Crystal Opal,320|216|168,#E8F8F5
+honolulu-b-g03,G03,G040,Spectrum Green,320|216|168,#A3E4D7
+honolulu-b-g08,G08,G090,Malachite,320|216,#2ECC71
+honolulu-b-g09,G09,G100,Forest Green,320|216,#27AE60
+honolulu-b-g14,G14,G150,Pine Tree Green,320|216,#145A32
+honolulu-b-g15,G15,G160,Pistachio,320|216,#ABEBC6
+honolulu-b-g17,G17,G180,Greyish Green,320|216,#A2D9CE
+honolulu-b-g18,G18,G200,Verdigris Dark,320|216,#73C6B6
+honolulu-b-g19,G19,G210,Greyish Olive,320|216,#7D6608
+honolulu-b-g21,G21,G230,Willow,320|216,#82E0AA
+honolulu-b-g23,G23,G250,Deep Green,320|216,#196F3D
+honolulu-b-bg07,BG07,BG10,Peacock Blue,320|216,#2E86C1
+honolulu-b-bg08,BG08,BG11,Aqua,320|216,#76D7C4
+honolulu-b-bg10,BG10,BG12,Teal Blue,320|216,#148F77
+honolulu-b-bg11,BG11,BG13,Coral Sea,320|216,#A3E4D7
+honolulu-b-bg12,BG12,BG14,Aqua Mint,320|216,#73C6B6
+honolulu-b-bg13,BG13,BG15,Duck Blue,320|216,#117A65
+honolulu-b-bg14,BG14,BG16,Ice Mint,320|216,#A2D9CE
+honolulu-b-bg15,BG15,BG17,Jasper,320|216,#45B39D
+honolulu-b-bg16,BG16,BG18,Dauphine,320|216,#D0ECE7
+honolulu-b-bg17,BG17,BG19,Ice Ocean,320|216,#5499C7
+honolulu-b-bg18,BG18,BG20,Abyss Green,320|216,#1F618D
+honolulu-b-bg20,BG20,BG22,Green Grey,320|216,#BFC9CA
+honolulu-b-bg22,BG22,BG23,Bush,320|216,#7F8C8D
+honolulu-b-bg23,BG23,BG24,Flagstone Blue,320|216,#566573
+honolulu-b-b01,B01,B010,Pale Porcelain Blue,320|216,#F4F6F7
+honolulu-b-b07,B07,B060,Peacock Blue,320|216,#3498DB
+honolulu-b-b15,B15,B160,Pale Blue,320|104,#D4E6F1
+honolulu-b-b16,B16,B170,Manganese Blue,320|104,#7FB3D5
+honolulu-b-b18,B18,B200,Smoky Blue,320|104,#5499C7
+honolulu-b-b19,B19,B210,Soft Greenish Blue,320|104,#A9CCE3
+honolulu-b-b22,B22,B240,Clematis,320|104,#5D6D7E
+honolulu-b-b26,B26,B280,Light Crockery Blue,320|104,#85929E
+honolulu-b-b29,B29,B300,Night Blue,320|104,#34495E
+honolulu-b-b30,B30,B310,Agate,320|104,#1B2631
+honolulu-b-bv01,BV01,BV1,Pale Thistle,320|104,#F5EEF8
+honolulu-b-bv02,BV02,BV2,Iridescent Mauve,320|104,#EBDEF0
+honolulu-b-bv04,BV04,BV3,Viola,320|104,#D7BDE2
+honolulu-b-bv06,BV06,BV4,Blue Berry,320|104,#AF7AC5
+honolulu-b-bv07,BV07,BV5,Blue Violet,320|104,#8E44AD
+honolulu-b-bv09,BV09,BV7,Hydrangea Blue,320|104,#7D3C98
+honolulu-b-bv10,BV10,BV8,Deep Reddish Blue,320|104,#5B2C6F
+honolulu-b-bv11,BV11,BV9,Dull Lavender,320|104,#D2B4DE
+honolulu-b-bv12,BV12,BV10,Greyish Lavender,320|104,#A569BD
+honolulu-b-bv13,BV13,BV11,Greyish Violet,320|104,#6C3483
+honolulu-b-bv14,BV14,BV12,Slate,320|104,#4A235A
+honolulu-b-bv16,BV16,BV14,Bluebell,320|104,#BB8FCE
+honolulu-b-v01,V01,V010,Rose Quartz,320|104,#F9EBEA
+honolulu-b-v03,V03,V040,Heath,320|104,#E8DAEF
+honolulu-b-v09,V09,V100,Amethyst,320|104,#7D3C98
+honolulu-b-v10,V10,V110,Wisteria,320|104,#D7BDE2
+honolulu-b-v11,V11,V120,Ash Lavender,320|104,#C39BD3
+honolulu-b-v12,V12,V130,Pale Blackberry,320|104,#884EA0
+honolulu-b-v17,V17,V170,Light Grape,320|104,#A93226
+honolulu-b-rv02,RV02,RV020,Evening Primrose,320|104,#FDEDEC
+honolulu-b-rv10,RV10,RV090,Begonia Pink,320|104,#E6B0AA
+honolulu-b-rv12,RV12,RV110,Light Pink,320|104,#F9EBEA
+honolulu-b-rv13,RV13,RV120,Pure Pink,320|104,#F2D7D5
+honolulu-b-rv16,RV16,RV150,Shadow Pink,320|104,#E6B0AA
+honolulu-b-rv21,RV21,RV190,Hollyhock,320|104,#D2B4DE
+honolulu-b-rv24,RV24,RV220,Greyish Cherry,320|104,#D7BDE2
+honolulu-b-e04,E04,E040,Lipstick Natural,320|104,#F5CBA7
+honolulu-b-e10,E10,E100,Reddish Brass,320|104,#D35400
+honolulu-b-e13,E13,E140,Soft Sun,320|104,#FAE5D3
+honolulu-b-e15,E15,E150,Hazelnut,320|104,#E59866
+honolulu-b-e18,E18,E180,Bisque,320|104,#FDF2E9
+honolulu-b-e20,E20,E200,Toast,320|104,#EB984E
+honolulu-b-e23,E23,E230,Sand White,320|104,#F2F3F4
+honolulu-b-e25,E25,E250,Clay,320|104,#BDC3C7
+honolulu-b-e27,E27,E270,Dark Bark,320|104,#566573
+honolulu-b-e29,E29,E290,Champagne,320|104,#D7BDE2
+honolulu-b-e32,E32,E320,Cashew,320|104,#4A235A
+honolulu-b-cg03,CG03,CG040,Cool Grey No. 0,320|104,#F2F3F4
+honolulu-b-cg05,CG05,CG060,Cool Grey No. 2,PASTEL48,#D7DBDD
+honolulu-b-cg07,CG07,CG080,Cool Grey No. 4,PASTEL48,#BDC3C7
+honolulu-b-cg08,CG08,CG090,Cool Grey No. 5,PASTEL48,#A6ACAF
+honolulu-b-cg09,CG09,CG100,Cool Grey No. 6,PASTEL48,#909497
+honolulu-b-cg10,CG10,CG110,Cool Grey No. 7,PASTEL48,#797D7F
+honolulu-b-cg11,CG11,CG120,Cool Grey No. 8,PASTEL48,#626567
+honolulu-b-cg12,CG12,CG130,Cool Grey No. 9,PASTEL48,#4D5656
+honolulu-b-cg13,CG13,CG140,Cool Grey No. 10,PASTEL48,#424949
+honolulu-b-wg02,WG02,WG03,Warm Grey No. 0,PASTEL48,#FBFCFC
+honolulu-b-wg03,WG03,WG04,Warm Grey No. 1,PASTEL48,#F4F6F7
+honolulu-b-wg05,WG05,WG06,Warm Grey No. 4,MID48,#D5DBDB
+honolulu-b-wg07,WG07,WG08,Warm Grey No. 6,MID48,#AAB7B8
+honolulu-b-wg11,WG11,WG12,Warm Grey No. 10,MID48,#616A6B
+honolulu-b-ng01,NG01,NG01,Neutral Grey No. 1,MID48,#F2F4F4
+honolulu-b-ng02,NG02,NG02,Neutral Grey No. 2,MID48,#E5E8E8
+honolulu-b-ng04,NG04,NG04,Neutral Grey No. 4,MID48,#B2BABB

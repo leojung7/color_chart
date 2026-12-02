@@ -1,0 +1,345 @@
+﻿official_code,official_old_code,official_name,legacy_ids,legacy_id_count
+Y00,Y010,Lemon Mist,honolulu-b-y00,1
+Y02,Y030,Lemon Chiffon,honolulu-b-y02,1
+Y03,G030,Pastel Yellow,honolulu-b-g02|honolulu-b-y03,2
+Y06,Y040,Butter,honolulu-b-y06,1
+Y07,GY6,Banana Cream,honolulu-b-y07|honolulu-b-yg03,2
+Y09,Y050,Summer Lemon,honolulu-b-y09,1
+Y14,G020,Pale Lemon Yellow,honolulu-b-y14,1
+Y17,Y080,Bright Lemon Yellow,honolulu-b-y05|honolulu-b-y17,2
+Y19,Y070,Canary,honolulu-b-y08|honolulu-b-y19,2
+Y111,Y2,Mustard,,0
+Y26,Y3,Light Gold,,0
+Y27,Y1,Sunflower,honolulu-b-y27,1
+Y28,Y6,Corn Yellow,,0
+Y29,YR33,Melon Yellow,honolulu-b-yr01,1
+Y213,YR2,Dark Marigold,,0
+Y215,Y180,Toffee,,0
+Y216,YR1,Caramel,,0
+Y34,Y121,Eggnog yellow,,0
+Y39,Y260,Straw,honolulu-b-y22,1
+Y311,Y270,Termite Beige,,0
+Y315,Y8,Olive Yellow,,0
+Y42,Y110,Warm Ivory,honolulu-b-y110|honolulu-b-y42,2
+Y45,YR240,Cream,,0
+Y46,YR250,Peach Yogurt,honolulu-b-yr26,1
+Y49,Y140,Autumn Leaf,,0
+Y410,YR260,Goldenrod,,0
+Y412,E490,Apple Cider,,0
+Y413,E240,Fawn,honolulu-b-e24,1
+Y415,Y9,Sand Storm,,0
+Y416,Y210,Golden Brown,honolulu-b-y416,1
+Y55,Y120,Golden Champagne,,0
+Y59,Y130,Marigold Yellow,,0
+Y515,E370,Light Walnut,,0
+Y62,E280,Sandy Beige,honolulu-b-e28,1
+Y69,E210,Milk Tea,honolulu-b-e21,1
+Y611,Y11,Dark Sand,honolulu-b-y11,1
+YR00,E010,Barely Blush,honolulu-b-e01,1
+YR03,YR220,Pastel Blush,honolulu-b-yr03|honolulu-b-yr23,2
+YR04,R18,Pastel Peach,honolulu-b-yr04,1
+YR06,E090,Raw Cashew,honolulu-b-e09|honolulu-b-yr06,2
+YR07,YR4,Salmon Orange,honolulu-b-yr07,1
+YR015,YR172,Burnt Orange,,0
+YR11,YR110,Peachy Blush,honolulu-b-yr11|honolulu-b-yr12,2
+YR17,YR120,Sunset Orange,honolulu-b-yr13|honolulu-b-yr17,2
+YR19,YR170,Marigold Orange,honolulu-b-yr18|honolulu-b-yr19,2
+YR111,Y10,Persimmon,,0
+YR112,YR3,Orange,,0
+YR213,YR180,Squash Orange,,0
+YR215,E080,Aged Cherry Wood,honolulu-b-e08,1
+YR33,R19,Rose Cream,,0
+YR34,R20,Peach Cream,,0
+YR39,BR3,Cinnamon,,0
+YR312,E110,Light Earth Brown,honolulu-b-yr312,1
+YR313,BR2,Potato Brown,,0
+YR314,E260,Sandalwood,,0
+YR43,R080,Pale Cherry Pink,honolulu-b-r13,1
+YR45,E030,Rosewater,honolulu-b-e03,1
+YR47,R29,Dusty Peach,,0
+YR52,YR030,Cameo Rose,honolulu-b-yr52,1
+YR55,E470,Pink Lemonade,honolulu-b-yr55,1
+YR57,BR208,Tropical Peach,,0
+YR58,R050,Pink Sand,,0
+YR59,YR070,Cantaloupe,,0
+YR511,YR090,Pale Coral,,0
+YR513,YR190,Papaya,,0
+YR515,YR5,Burnt Sienna,honolulu-b-e07,1
+E05,G220,Pale Moss,honolulu-b-e05|honolulu-b-g20|honolulu-b-yg13,3
+E06,E432,Bog Mist Green,honolulu-b-e06,1
+E011,E434,Pale Camo Green,,0
+E14,YG040,Khaki Beige,honolulu-b-e14,1
+E17,Y250,Sage Grey,honolulu-b-e17|honolulu-b-y21,2
+E19,YG080,Dried Sage,honolulu-b-e19,1
+E22,GY173,Lime Juice,honolulu-b-e22,1
+E26,Y230,Pale Celery,honolulu-b-e26|honolulu-b-y18,2
+E211,E440,Light Elm Wood,,0
+E212,Y7,Dusty Olive,,0
+E311,E300,Sandbar Brown,honolulu-b-e30,1
+E313,E450,Swamp Mud,,0
+E314,E460,Military Olive,,0
+E44,E160,Soft Sand,honolulu-b-e16|honolulu-b-e44,2
+E46,E220,Coral Sand,,0
+E413,E310,Dark Brown,honolulu-b-e31,1
+E415,BR1,Cedar brown,,0
+E58,E170,Fawn Brown,,0
+E511,Y12,Chocolate Mocha,honolulu-b-y12,1
+E515,Y13,Black Brown,honolulu-b-e515|honolulu-b-y13,2
+E69,E120,Russet brown,honolulu-b-e11,1
+E610,E060,Light Mahogany,,0
+E614,E130,Maple Syrup,honolulu-b-e12,1
+E713,R284,Red Bean,,0
+E85,E050,Cherry Taupe,,0
+E92,E380,Ash Rose,,0
+E97,E400,Deep Rose Grey,,0
+E914,E430,Bark Brown,,0
+R012,R070,Fruit Punch,,0
+R013,Y5,Tomato,,0
+R014,R2,Deep Vermilion,honolulu-b-r014,1
+R015,R3,Crimson,honolulu-b-r015|honolulu-b-rv15,2
+R016,R180,Chili Red,honolulu-b-r016,1
+R15,R110,Lychee Juice,honolulu-b-r01|honolulu-b-r15,2
+R16,R21,Light Salmon,honolulu-b-r16,1
+R112,R150,Reddish Pink,honolulu-b-r04|honolulu-b-r112,2
+R22,RV260,Ballet Pink,honolulu-b-r22,1
+R23,RV270,Sakura,honolulu-b-r23,1
+R25,RV300,Tender Pink,honolulu-b-r18|honolulu-b-r25,2
+R26,R190,Valentine Pink,honolulu-b-r05|honolulu-b-r26,2
+R27,R120,Pink Satin,honolulu-b-r27,1
+R28,R9,Pink Carnation,honolulu-b-r28,1
+R210,R1,Deep Blush,honolulu-b-r210,1
+R211,R230,Ruby,honolulu-b-r09|honolulu-b-r211,2
+R212,R170,Mulberry,,0
+R213,R6,Pomegranate,,0
+R215,R8,Morello Cherry,,0
+R38,R23,Rose Pink,honolulu-b-r38,1
+R310,RV330,Purplish Pink,,0
+R312,RV350,Magenta,,0
+R46,R12,Old Rose,honolulu-b-r12|honolulu-b-r46,2
+R48,R200,Cherry Rose,honolulu-b-r06,1
+R410,R160,Raspberry,honolulu-b-r410,1
+R412,R4,Cerise,,0
+R413,R5,Amaranth,,0
+R50,R242,Orchid Wisp,,0
+R54,R250,Lavender Fog,,0
+R56,R270,Puce,,0
+R57,R280,Rose Dust,,0
+R59,R240,Wine Berry,,0
+R513,R290,Deep Wine,,0
+R514,R7,Prune Juice,,0
+R69,R282,Dark Mauve,,0
+R612,R340,Raisin,,0
+R615,R350,Black Grape,honolulu-b-r615,1
+RV01,RV010,Water Lily,honolulu-b-rv01,1
+RV04,RV030,Light Orchid,honolulu-b-rv03|honolulu-b-rv04,2
+RV05,RV280,Pink Pearl,honolulu-b-rv05,1
+RV08,R10,Pastel Pink,honolulu-b-r10|honolulu-b-rv08,2
+RV09,RV070,Disco Pink,honolulu-b-rv07|honolulu-b-rv09,2
+RV17,R22,Pink,honolulu-b-rv17,1
+RV18,R14,Bubblegum,honolulu-b-r14|honolulu-b-rv18,2
+RV19,R15,Dahlia Pink,honolulu-b-r31|honolulu-b-rv19,2
+RV111,RP6,Hot Pink,,0
+RV23,RV130,Pink Wisp,honolulu-b-rv14|honolulu-b-rv23,2
+RV25,RV180,Rosy Lilac,honolulu-b-rv20|honolulu-b-rv25,2
+RV28,RV200,Hibiscus Pink,honolulu-b-rv22,1
+RV29,RV320,Plum Pink,,0
+RV212,RP1,Rich Raspberry,,0
+RV33,RV160,Thistle,,0
+RV34,V020,Faded Lilac,honolulu-b-v07,1
+RV35,V150,Bright Lilac,honolulu-b-v15,1
+RV39,RV080,Bright Fuchsia,,0
+RV310,RV100,Fuchsia,honolulu-b-rv06|honolulu-b-rv11,2
+RV311,P2,Pansy,,0
+RV314,P1,Grape Juice,,0
+RV316,R16,Grape Jelly,honolulu-b-rv316,1
+RV57,V160,Dark Lilac,honolulu-b-v16,1
+RV514,RV240,Violet Merlot,honolulu-b-rv26,1
+RV515,RV250,Ripe Mulberry,honolulu-b-rv27,1
+V08,V050,Light Violet,honolulu-b-v04|honolulu-b-v08,2
+V010,P4,Faded Violet,,0
+V013,V210,Violet,,0
+V015,V080,Deep Violet,honolulu-b-v06,1
+V13,R11,Greyed Lavender,honolulu-b-v13,1
+V14,V030,Pale Purple,honolulu-b-v02|honolulu-b-v14,2
+V18,P3,Bright Lavender,honolulu-b-v18,1
+V112,V070,Vivid Violet,honolulu-b-v112,1
+V22,V230,Lavender Wisp,,0
+V29,V060,Dull Violet,honolulu-b-v05,1
+V216,R17,Morning Glory,honolulu-b-r17,1
+V32,V322,Icy Periwinkle,,0
+V34,V330,Periwinkle,,0
+V38,R24,Deep Periwinkle,,0
+V46,V250,Lavender,,0
+V412,V270,Lobelia,,0
+V414,V320,Electric Indigo,,0
+V416,P5,Deep Purple,,0
+BV05,B340,Cornflower,honolulu-b-bv05,1
+BV08,B350,Havelock Blue,honolulu-b-bv08,1
+BV013,B380,French Ultramarine,,0
+BV015,B440,Deep Ultramarine,,0
+BV15,V340,Dusty Periwinkle,honolulu-b-bv15,1
+BV115,V450,Shadow Blue,,0
+BV26,R25,Pale Blue Violet,honolulu-b-bv26,1
+BV28,V370,Bluebonnet,,0
+BV29,R13,Iris,,0
+BV210,V390,Blueberry,,0
+BV31,BG3,Cloud Blue,,0
+BV32,B220,Pale Sky Blue,honolulu-b-b20,1
+BV35,B120,Arctic Blue,honolulu-b-bv03,1
+BV38,PB1,Sky Blue,,0
+BV310,PB2,Brilliant Blue,,0
+BV311,B180,Royal Blue,honolulu-b-b14|honolulu-b-b17,2
+BV312,B190,Deep Royal Blue,honolulu-b-bv312,1
+BV314,PB3,Lapis Lazuli,honolulu-b-b11,1
+BV315,PB4,Cobalt Blue,honolulu-b-b13,1
+BV48,B260,Distressed Denim,honolulu-b-b24,1
+BV414,B270,Denim Blue,honolulu-b-b25,1
+BV415,B290,Antwerp Blue,,0
+BV58,B140,Crystal Blue,,0
+BV514,PB5,Vintage Navy,,0
+B02,BG4,Light Minty Blue,honolulu-b-b02,1
+B03,B030,Frost,honolulu-b-b03|honolulu-b-b04,2
+B05,B050,Robin Egg Blue,honolulu-b-b05,1
+B06,B110,Light Cerulean,honolulu-b-b06|honolulu-b-b12,2
+B08,PB7,Cotton Candy Blue,honolulu-b-b08,1
+B09,B070,Tahitian Blue,honolulu-b-b09,1
+B015,B090,Celadon Blue,honolulu-b-b10,1
+B111,PB8,Pool Blue,,0
+B112,B080,Process Blue,,0
+B114,B64,Cerulean Blue,honolulu-b-b114,1
+B115,PB6,Classic Blue,,0
+B21,MG020,Porcelain Blue,honolulu-b-b21,1
+B27,MG030,Fog Blue,honolulu-b-b27,1
+B28,B250,Smoke Blue,honolulu-b-b23|honolulu-b-b28,2
+B310,BGII03,Blue Dusk,,0
+B311,MG060,Stone Blue,,0
+B315,PB11,Deep Cerulean,,0
+B411,BGII05,Rich Slate Blue,,0
+B412,MG100,Gunmetal Blue,,0
+B415,BGII09,Stormy Night,honolulu-b-b415,1
+BG04,G322,Sea Spray,honolulu-b-bg04,1
+BG05,BG68,Light Sea Blue,honolulu-b-bg05,1
+BG09,G326,Aquamarine,honolulu-b-bg09,1
+BG011,G500,Teal,honolulu-b-bg011,1
+BG19,G324,Sea Blue,honolulu-b-bg19,1
+BG114,PB9,Faded Teal,,0
+BG21,G320,Mint Whisp,honolulu-b-bg21,1
+BG24,G420,Sea Glass Blue,,0
+BG211,G360,Spearmint,honolulu-b-bg211,1
+BG212,G4,Bright Pine Green,,0
+BG215,BG8,Dark Pine Green,,0
+BG310,G340,Seafoam Green,honolulu-b-bg310,1
+BG311,PB10,Turquoise,,0
+BG314,BG6,Peacock Green,,0
+BG315,BG7,Castleton Green,honolulu-b-bg03,1
+G012,G330,Mineral Green,honolulu-b-g012,1
+G013,BG5,Muted Turquoise,honolulu-b-bg02,1
+G112,G9,Pale Cobalt Green,honolulu-b-yg11,1
+G113,G6,Dusty Jade Green,,0
+G114,G5,Aged Pine Green,,0
+G24,G410,Celadon,honolulu-b-g24,1
+G210,G490,Sea Green,,0
+G34,G120,Pale Green,honolulu-b-g11|honolulu-b-g34,2
+G36,G8,Glass Green,,0
+G310,G2,Shamrock Green,,0
+G311,G3,Jade Green,,0
+G312,G1,Emerald Green,honolulu-b-g312,1
+G313,G390,Green,,0
+G315,BG1,Dark Emerald,,0
+G316,BG2,Deep Jade Green,honolulu-b-bg01,1
+G41,G110,Peppermint,honolulu-b-g10,1
+G43,GY172,Vintage Pale Green,,0
+G44,G440,Sea Glass Green,honolulu-b-g44,1
+G47,G140,Spring Green,honolulu-b-g47,1
+G49,GY1,Sour Apple,,0
+G410,GY2,Grass Green,honolulu-b-yg01,1
+YG06,GY7,Sugarcane,honolulu-b-yg04|honolulu-b-yg06,2
+YG07,G050,Honeydew Melon,honolulu-b-g04|honolulu-b-yg07,2
+YG012,GY4,Yellow Green,honolulu-b-yg012,1
+YG015,GY42,Dark Olive,,0
+YG111,G060,Celery,honolulu-b-g05,1
+YG112,G070,Lemon Lime,honolulu-b-g06,1
+YG113,G080,Pear Green,honolulu-b-g07,1
+YG29,G260,Apple Green,,0
+YG211,GY5,Edamame,,0
+YG212,GY8,Guacamole,honolulu-b-yg05,1
+YG215,G300,Thatch Green,honolulu-b-yg215,1
+YG36,G240,Beige Green,honolulu-b-g22|honolulu-b-yg36,2
+YG312,G270,Artichoke Green,,0
+YG413,G470,Fern Green,,0
+YG414,GY43,Dark Fern Green,,0
+YG415,G7,Cascade Green,,0
+YG510,GY3,Bud Green,honolulu-b-yg02,1
+YG66,G130,Fresh Green,honolulu-b-g13,1
+YG610,G170,Bright Lime,honolulu-b-g16,1
+YG611,G190,Mantis Green,honolulu-b-yg611,1
+CG01,CG020,Cloud Grey,honolulu-b-cg01,1
+CG02,CG030,Light Grey,honolulu-b-cg02,1
+CG17,CG5,Cool Grey,,0
+CG18,CGII04,Icy Grey,,0
+CG24,CG050,Grey,honolulu-b-cg04,1
+CG25,NG03,Deep Grey,honolulu-b-ng03,1
+CG28,CG070,Web Grey,honolulu-b-cg06,1
+BGY00,BG050,Cashmere Grey,,0
+BGY02,BG9,Pigeon Grey,honolulu-b-bg06,1
+BGY13,GG060,Seagull Grey,,0
+BGY15,GG5,Blue Steel Grey,,0
+BGY18,GG9,Graphite Grey,,0
+BGY24,CGII07,Storm Grey,,0
+BGY25,CGII08,Cracked Pepper,,0
+BGY35,CGII09,Iron Grey,,0
+BGY38,NG09,Charcoal Grey,,0
+YGY02,RG030,Abalone Grey,,0
+YGY05,RG050,Dovetail Grey,,0
+YGY11,WG01,Collingwood Grey,honolulu-b-ygy11,1
+YGY13,WG050,Oyster Grey,,0
+YGY17,WG070,Platinum Grey,,0
+YGY18,WG090,Stone Grey,,0
+WG01,RG110,Light Lavender,honolulu-b-wg01,1
+WG04,RG120,Icy Lavender,honolulu-b-wg04,1
+WG06,RG150,Star Dust,honolulu-b-wg06,1
+WG08,RG080,Heathered Grape,honolulu-b-wg08,1
+WG10,CGII00,Porcelain,honolulu-b-wg10,1
+WG26,WG3,Silver Grey,honolulu-b-wg26,1
+WG27,WG4,Antique Silver,,0
+WG37,WG09,Dark Charcoal,honolulu-b-wg09,1
+WG38,WG130,Caviar,,0
+GG03,GG1,Silver Cloud,,0
+GG05,GG3,Evergreen Fog,,0
+GG07,GG110,Steel Grey,,0
+GG10,CG2,Soft Cool Grey,,0
+GG11,BG060,Fog Grey,,0
+GG12,BG070,Pastel Icy Grey,,0
+GG15,NG07,Dark Neutral Grey,honolulu-b-gg15,1
+GG16,NG060,Dark Anchor Grey,,0
+GG24,GG020,Wispy Grey,,0
+GG25,GG040,Pilgrim Haze,,0
+FY00,FY010,Fluorescent Yellow,,0
+FY01,FY020,Fluorescent Orange,,0
+FY02,FY030,Fluorescent Red,,0
+FY04,FY050,Fluorescent Violet,,0
+120,120,Black,honolulu-b-120,1
+E47,YR209,Camel,,0
+E615,YR91,Cherry Cola,,0
+YR02,WG0.5,Peach Silk,honolulu-b-yr02,1
+YR37,YR20,Roasted Cashew,honolulu-b-yr37,1
+E49,Y145,Honey Brown,,0
+E75,R26,Light Rose Taupe,honolulu-b-e75,1
+YR38,YR107,Burnt Ochre,honolulu-b-yr38,1
+E711,R27,Old Mahogany,,0
+YR09,YR7,Sandstone,honolulu-b-yr09,1
+E513,YR95,Taupe Brown,,0
+E81,R30,Spanish Pink,honolulu-b-e81,1
+E66,YR148,Light Fawn,,0
+E814,R28,Caput Mortuum,,0
+E612,YR10,Brick Brown,honolulu-b-yr10,1
+Y210,YR34,Pumpkin Yellow,,0
+YR29,YR8,Grapefruit,,0
+Y43,YR212,Warm Beige,,0
+E59,YR9,Chestnut,,0
+Y48,YR6,Light Apricot,,0
+E514,YR92,Dark Chocolate,,0
+YR25,YR205,Powder Orange,honolulu-b-yr25,1
+E111,YG100,Pewter Green,,0
+YR05,E020,Cotton Pearl,honolulu-b-e02|honolulu-b-yr05,2
+YR56,R090,Light Apricot Pink,,0

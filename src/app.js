@@ -38,6 +38,7 @@ import { renderOrganizerMap, findMarkerLocation } from './organizer/organizerMap
 import { addCustomMarker, deleteCustomMarker, renderCustomMarkers } from './custom/customMarkers.js';
 import { loadSavedPalette, deleteSavedPalette, renderSavedPalettes } from './palette/savedPalettes.js';
 import { exportBackup, importBackup } from './backup/backupSync.js';
+import { searchOfficialReference } from './data/officialReference.js';
 
 function changePaper(c) {
     const body = document.getElementById('appBody');
@@ -123,7 +124,8 @@ Object.assign(window, {
     loadSavedPalette,
     deleteSavedPalette,
     exportBackup,
-    importBackup
+    importBackup,
+    searchOfficialReference
 });
 
 // Initialize Studio
@@ -131,3 +133,4 @@ restoreFromHash();
 renderSetCheckboxes();
 renderChart();
 renderTray();
+searchOfficialReference();

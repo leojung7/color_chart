@@ -4,7 +4,7 @@ import { getHue, getLuma } from '../data/colorMath.js';
 function getSortedOwned() {
     const famOrder = ["R", "YR", "Y", "YG", "G", "BG", "B", "BV", "V", "RV", "E", "GREY", "0"];
     return getAllMarkers()
-        .filter(m => !m.sets || m.sets.some(s => state.selectedSets.includes(s)))
+        .filter(m => state.selectedSets.includes("ALL") || !m.sets || m.sets.some(s => state.selectedSets.includes(s)))
         .sort((a, b) => {
             const fDiff = famOrder.indexOf(a.fam) - famOrder.indexOf(b.fam);
             if (fDiff !== 0) return fDiff;

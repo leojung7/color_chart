@@ -40,7 +40,7 @@ export function extractTopColors(canvas, ctx) {
     const area = document.getElementById('extractedPaletteArea');
     area.classList.remove('hidden');
     const ownedOnly = document.getElementById('matchOwnedOnly').checked;
-    const pool = getAllMarkers().filter(m => m.code !== "0" && (!ownedOnly || !m.sets || m.sets.some(s => state.selectedSets.includes(s))));
+    const pool = getAllMarkers().filter(m => m.code !== "0" && (!ownedOnly || state.selectedSets.includes("ALL") || !m.sets || m.sets.some(s => state.selectedSets.includes(s))));
 
     document.getElementById('extractedColorsList').innerHTML = sorted.map(([hex]) => {
         let best = pool[0], bestD = Infinity;
@@ -69,7 +69,7 @@ export function pickColorFromCanvas(e) {
     const pool = getAllMarkers().filter(m => {
         if (m.code === "0") return false;
         if (!ownedOnly) return true;
-        return !m.sets || m.sets.some(s => state.selectedSets.includes(s));
+        return state.selectedSets.includes("ALL") || !m.sets || m.sets.some(s => state.selectedSets.includes(s));
     });
 
     const ranked = pool.map(m => ({ ...m, dist: deltaE2000(sampledHex, m.hex) }))

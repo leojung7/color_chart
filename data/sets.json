@@ -1,62 +1,122 @@
 [
   {
+    "id": "ALL",
+    "label": "All 344 Official Honolulu Colors",
+    "expectedCount": 344,
+    "category": "view",
+    "official": true
+  },
+  {
     "id": "320",
-    "label": "320 Master Set",
+    "label": "Honolulu 320 Basic",
     "expectedCount": 320,
-    "category": "main"
+    "category": "main",
+    "official": true
   },
   {
     "id": "216",
-    "label": "216 Set",
+    "label": "Honolulu 216",
     "expectedCount": 216,
-    "category": "main"
+    "category": "main",
+    "official": true
   },
   {
     "id": "168",
-    "label": "168 Set",
+    "label": "Honolulu 168",
     "expectedCount": 168,
-    "category": "main"
+    "category": "main",
+    "official": true
   },
   {
     "id": "120",
-    "label": "120 Set",
+    "label": "Honolulu 120",
     "expectedCount": 120,
-    "category": "main"
+    "category": "main",
+    "official": true
   },
   {
     "id": "104",
-    "label": "104 Set",
+    "label": "Honolulu 104",
     "expectedCount": 104,
-    "category": "expansion"
+    "category": "expansion",
+    "official": true
   },
   {
-    "id": "80",
-    "label": "80 Set",
-    "expectedCount": 80,
-    "category": "main"
+    "id": "72",
+    "label": "Honolulu 72",
+    "expectedCount": 72,
+    "category": "main",
+    "official": true
   },
   {
     "id": "48",
-    "label": "48 Set",
+    "label": "Honolulu 48 Basic",
     "expectedCount": 48,
-    "category": "main"
+    "category": "main",
+    "official": true
+  },
+  {
+    "id": "24",
+    "label": "Honolulu 24 Basic",
+    "expectedCount": 24,
+    "category": "main",
+    "official": true
+  },
+  {
+    "id": "PASTEL96",
+    "label": "Honolulu 96 Pastel",
+    "expectedCount": 96,
+    "category": "specialty",
+    "official": true
   },
   {
     "id": "PASTEL48",
-    "label": "48 Pastels",
+    "label": "Honolulu 48 Pastel — Sweetness",
     "expectedCount": 48,
-    "category": "specialty"
+    "category": "specialty",
+    "official": true
+  },
+  {
+    "id": "PASTEL48B",
+    "label": "Honolulu New 48 Pastel — Blossoming",
+    "expectedCount": 48,
+    "category": "specialty",
+    "official": true
   },
   {
     "id": "MID48",
-    "label": "48 Mid-Tones",
+    "label": "Honolulu 48 Mid-tone",
     "expectedCount": 48,
-    "category": "specialty"
+    "category": "specialty",
+    "official": true
+  },
+  {
+    "id": "SKIN24",
+    "label": "Honolulu 24 Skin Tone",
+    "expectedCount": 24,
+    "category": "specialty",
+    "official": true
   },
   {
     "id": "SKIN36",
-    "label": "36 Skin Tones",
+    "label": "Honolulu 36 Skin Tone",
     "expectedCount": 36,
-    "category": "specialty"
+    "category": "specialty",
+    "official": true
+  },
+  {
+    "id": "GRAY36",
+    "label": "Honolulu 36 Gray Tone",
+    "expectedCount": 36,
+    "category": "specialty",
+    "official": true
+  },
+  {
+    "id": "80",
+    "label": "Legacy 80 Filter (73 of 80 records mapped)",
+    "expectedCount": 73,
+    "category": "legacy",
+    "official": false,
+    "note": "Historical website filter, not listed in the current Ohuhu index. Only uniquely mapped legacy records are included; unresolved legacy rows are retained in the migration audit."
   }
 ]
