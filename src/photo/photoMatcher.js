@@ -1,4 +1,4 @@
-import { state, getAllMarkers } from '../data/state.js';
+import { state, getAllMarkers, markerKey } from '../data/state.js';
 import { deltaE2000 } from '../data/colorMath.js';
 
 export function handleImageUpload(e) {
@@ -49,7 +49,7 @@ export function extractTopColors(canvas, ctx) {
             if (d < bestD) { bestD = d; best = m; }
         });
         return `
-            <div onclick="addToTray('${best.code}')" class="cursor-pointer bg-slate-900 border border-slate-800 rounded p-1.5 text-center hover:border-indigo-500">
+            <div onclick="addToTray('${markerKey(best)}')" class="cursor-pointer bg-slate-900 border border-slate-800 rounded p-1.5 text-center hover:border-indigo-500">
                 <div class="h-6 rounded mb-1" style="background-color:${best.hex}"></div>
                 <div class="text-[9px] font-bold mono">${best.code}</div>
             </div>
@@ -81,11 +81,11 @@ export function pickColorFromCanvas(e) {
             <div class="flex items-center gap-2">
                 <span class="w-5 h-5 rounded border border-slate-700" style="background-color:${m.hex}"></span>
                 <div>
-                    <div class="text-xs font-bold mono text-slate-200">${m.code} <span class="text-[10px] font-normal text-slate-400">(ΔE2k ${m.dist.toFixed(1)})</span></div>
+                    <div class="text-xs font-bold mono text-slate-200">${m.code} · ${m.primarySeries || 'Honolulu'} <span class="text-[10px] font-normal text-slate-400">(ΔE2k ${m.dist.toFixed(1)})</span></div>
                     <div class="text-[10px] text-slate-400">${m.name}</div>
                 </div>
             </div>
-            <button onclick="addToTray('${m.code}')" class="text-[11px] text-indigo-400 hover:underline">+ Tray</button>
+            <button onclick="addToTray('${markerKey(m)}')" class="text-[11px] text-indigo-400 hover:underline">+ Tray</button>
         </div>
     `).join('');
 }

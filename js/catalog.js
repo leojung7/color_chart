@@ -3,7 +3,7 @@
  */
 import { isValidHex, classifyTemperature } from './color-utils.js';
 
-const VALID_FAMILIES = new Set(['R', 'YR', 'Y', 'YG', 'G', 'BG', 'B', 'BV', 'V', 'RV', 'E', 'GREY', '0']);
+const VALID_FAMILIES = new Set(['R', 'YR', 'Y', 'YG', 'G', 'BG', 'B', 'BV', 'V', 'RV', 'E', 'GREY', '0', 'BGY', 'YGY', 'CG', 'WG', 'GG', 'MG', 'FY', 'RP', 'W']);
 
 let builtInMarkers = [];
 let availableSets = [];
@@ -43,15 +43,16 @@ export async function loadCatalogData() {
     for (const item of rawMarkers) {
         if (!item || typeof item.code !== 'string') continue;
         const code = item.code.trim();
-        if (!dedupMap.has(code)) {
-            dedupMap.set(code, {
+        const identity = item.id || `${item.primarySeries || item.series?.[0] || 'Honolulu'}:${code}`;
+        if (!dedupMap.has(identity)) {
+            dedupMap.set(identity, {
                 ...item,
                 code,
                 sets: Array.isArray(item.sets) ? [...new Set(item.sets.map(String))] : [],
                 source: 'builtin'
             });
         } else {
-            const existing = dedupMap.get(code);
+            const existing = dedupMap.get(identity);
             const incomingSets = Array.isArray(item.sets) ? item.sets.map(String) : [];
             existing.sets = [...new Set([...existing.sets, ...incomingSets])];
         }
@@ -85,10 +86,11 @@ export function validateCatalogRecords(records, setsMeta = []) {
             return;
         }
         const code = String(rec.code).trim();
-        if (seenCodes.has(code)) {
-            duplicateCodes.push(code);
+        const identity = rec.id || `${rec.primarySeries || rec.series?.[0] || 'Honolulu'}:${code}`;
+        if (seenCodes.has(identity)) {
+            duplicateCodes.push(`${identity} (${code})`);
         } else {
-            seenCodes.add(code);
+            seenCodes.add(identity);
         }
 
         if (!isValidHex(rec.hex)) {
@@ -128,9 +130,10 @@ export function getActiveCatalog(importedMarkers = []) {
         return mergedCatalogCache;
     }
 
-    const builtInMap = new Map(builtInMarkers.map(m => [m.code, m]));
+    const identityOf = m => m.id || `${m.primarySeries || m.series?.[0] || 'Honolulu'}:${m.code}`;
+    const builtInMap = new Map(builtInMarkers.map(m => [identityOf(m), m]));
     const result = builtInMarkers.map(m => ({ ...m, hasConflict: false }));
-    const resultIndexMap = new Map(result.map((m, idx) => [m.code, idx]));
+    const resultIndexMap = new Map(result.map((m, idx) => [identityOf(m), idx]));
 
     const conflicts = [];
     const addedCustom = [];
@@ -139,18 +142,19 @@ export function getActiveCatalog(importedMarkers = []) {
         for (const imp of importedMarkers) {
             if (!imp || typeof imp.code !== 'string' || !imp.code.trim()) continue;
             const code = imp.code.trim();
+            const identity = identityOf(imp);
 
-            if (builtInMap.has(code)) {
+            if (builtInMap.has(identity)) {
                 // Never overwrite built-in record; flag conflict for user review
-                const idx = resultIndexMap.get(code);
+                const idx = resultIndexMap.get(identity);
                 result[idx].hasConflict = true;
                 result[idx].conflictDetail = imp;
                 conflicts.push({
                     code,
-                    builtInName: builtInMap.get(code).name,
+                    builtInName: builtInMap.get(identity).name,
                     importedName: imp.name || '(unnamed)'
                 });
-            } else if (!resultIndexMap.has(code)) {
+            } else if (!resultIndexMap.has(identity)) {
                 const customEntry = {
                     code,
                     old: imp.old || '',
@@ -162,7 +166,7 @@ export function getActiveCatalog(importedMarkers = []) {
                     source: 'imported',
                     hasConflict: false
                 };
-                resultIndexMap.set(code, result.length);
+                resultIndexMap.set(identity, result.length);
                 result.push(customEntry);
                 addedCustom.push(code);
             }
@@ -191,7 +195,8 @@ export function validateImportPayload(rawJson) {
         return { valid: false, error: 'JSON must be an array of marker objects or { "markers": [...] }.' };
     }
 
-    const builtInCodes = new Set(builtInMarkers.map(m => m.code));
+    const identityOf = m => m.id || `${m.primarySeries || m.series?.[0] || 'Honolulu'}:${m.code}`;
+    const builtInCodes = new Set(builtInMarkers.map(identityOf));
     const seenInImport = new Set();
     const validRecords = [];
     const conflicts = [];
@@ -204,13 +209,14 @@ export function validateImportPayload(rawJson) {
             continue;
         }
         const code = item.code.trim();
-        if (seenInImport.has(code)) {
+        const identity = identityOf(item);
+        if (seenInImport.has(identity)) {
             duplicatesInFile.push(code);
             continue;
         }
-        seenInImport.add(code);
+        seenInImport.add(identity);
 
-        if (builtInCodes.has(code)) {
+        if (builtInCodes.has(identity)) {
             conflicts.push(code);
         }
         validRecords.push(item);

@@ -24,7 +24,7 @@ export function renderDashboard() {
         `).join('');
     }
 
-    const families = ["R", "YR", "Y", "YG", "G", "BG", "B", "BV", "V", "RV", "E", "GREY"];
+    const families = ["R", "YR", "Y", "YG", "G", "BG", "B", "BV", "V", "RV", "E", "BGY", "YGY", "CG", "WG", "GG", "MG", "FY", "RP", "GREY"];
     const famGridEl = document.getElementById('familyCompletionGrid');
     if (famGridEl) {
         famGridEl.innerHTML = families.map(fam => {

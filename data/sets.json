@@ -1,8 +1,8 @@
 [
   {
     "id": "ALL",
-    "label": "All 344 Official Honolulu Colors",
-    "expectedCount": 344,
+    "label": "All 664 Honolulu + Oahu Catalog Records",
+    "expectedCount": 664,
     "category": "view",
     "official": true
   },
@@ -118,5 +118,33 @@
     "category": "legacy",
     "official": false,
     "note": "Historical website filter, not listed in the current Ohuhu index. Only uniquely mapped legacy records are included; unresolved legacy rows are retained in the migration audit."
+  },
+  {
+    "id": "OAHU320",
+    "label": "Oahu 320 Basic",
+    "expectedCount": 320,
+    "category": "main",
+    "official": true
+  },
+  {
+    "id": "OAHU200",
+    "label": "Oahu 200 Basic",
+    "expectedCount": 200,
+    "category": "main",
+    "official": true
+  },
+  {
+    "id": "OAHU120NEW",
+    "label": "Oahu New 120",
+    "expectedCount": 120,
+    "category": "expansion",
+    "official": true
+  },
+  {
+    "id": "KAALA-CROSS-REFERENCE",
+    "label": "Kaala Cross-Series References (verified rows)",
+    "expectedCount": 1,
+    "category": "cross-reference",
+    "official": true
   }
 ]

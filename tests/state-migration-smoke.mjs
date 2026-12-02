@@ -32,6 +32,6 @@ if (state.favorites[markerKey(r015)] !== true) throw new Error('Favorite state w
 if (state.ink[markerKey(r016)] !== 25) throw new Error('Ink state was not migrated');
 if (state.usage[markerKey(r014)] !== 3) throw new Error('Usage state was not migrated');
 if (state.selectedSets.join(',') !== 'ALL') throw new Error('Legacy default 320-only filter was not upgraded to All Catalog Records');
-if (state.tray.join(',') !== 'R014,R015') throw new Error('Tray codes were not preserved');
-if (state.palettes[0].codes.join(',') !== 'R014,R015') throw new Error('Saved palette was not preserved');
-console.log('PASS: legacy swatches, favorites, ink, usage, tray, palette and uniquely mapped legacy IDs survive migration; ambiguous old codes are not guessed.');
+if (state.tray.join(',') !== `${markerKey(r014)},${markerKey(r015)}`) throw new Error('Tray references were not migrated to stable marker IDs');
+if (state.palettes[0].codes.join(',') !== `${markerKey(r014)},${markerKey(r015)}`) throw new Error('Saved palette references were not migrated to stable marker IDs');
+console.log('PASS: legacy swatches, favorites, ink, usage, tray, palettes and uniquely mapped legacy IDs survive migration using stable IDs.');

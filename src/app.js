@@ -1,4 +1,4 @@
-import { state, saveState } from './data/state.js';
+import { state, saveState, resolveMarker, markerKey } from './data/state.js';
 import {
     renderSetCheckboxes,
     toggleSet,
@@ -59,7 +59,7 @@ function restoreFromHash() {
     if (hash && hash.startsWith('#studio=')) {
         try {
             const data = JSON.parse(atob(hash.replace('#studio=', '')));
-            if (Array.isArray(data.tray)) state.tray = data.tray;
+            if (Array.isArray(data.tray)) state.tray = data.tray.map(value => resolveMarker(value)).filter(Boolean).map(markerKey);
             if (Array.isArray(data.sets)) state.selectedSets = data.sets;
             if (data.paper) changePaper(data.paper);
             saveState();

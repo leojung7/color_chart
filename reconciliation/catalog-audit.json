@@ -1,19 +1,306 @@
 {
-  "generatedAt": "2026-12-02T16:14:37.543Z",
-  "websiteRecordCount": 344,
-  "official344ReferenceCount": 344,
-  "official320ReferenceCount": 320,
-  "officialCodesNotInWebsite": 0,
-  "websiteCodesOutsideOfficial320": 24,
-  "officialCollectionReferenceCount": 15,
+  "generatedAt": "2026-12-02T22:00:21.746Z",
+  "websiteRecordCount": 664,
+  "honoluluRecordCount": 344,
+  "oahuRecordCount": 320,
+  "officialHonolulu344ReferenceCount": 344,
+  "officialHonolulu320ReferenceCount": 320,
+  "officialHonoluluCodesMissing": [],
+  "officialHonoluluUnexpected": [],
+  "officialCollectionReferenceCount": 18,
   "collectionMismatches": [],
   "legacyIdsMapped": 217,
-  "legacyRecordsUnmapped": 127,
   "duplicateLegacyIds": [],
-  "duplicateAliases": [],
-  "ambiguousOldCodes": [],
-  "duplicateCodes": [],
-  "duplicateIds": [],
+  "duplicateAliases": [
+    {
+      "alias": "G020",
+      "records": [
+        "Honolulu:Y14",
+        "Oahu:YGY01"
+      ]
+    },
+    {
+      "alias": "YG040",
+      "records": [
+        "Honolulu:E14",
+        "Oahu:YGY25"
+      ]
+    },
+    {
+      "alias": "E190",
+      "records": [
+        "Honolulu:E19",
+        "Oahu:E75"
+      ]
+    },
+    {
+      "alias": "E440",
+      "records": [
+        "Honolulu:E211",
+        "Oahu:E315"
+      ]
+    },
+    {
+      "alias": "E460",
+      "records": [
+        "Honolulu:E314",
+        "Oahu:E413"
+      ]
+    },
+    {
+      "alias": "RV210",
+      "records": [
+        "Honolulu:RV23",
+        "Oahu:RV08"
+      ]
+    },
+    {
+      "alias": "B190",
+      "records": [
+        "Honolulu:BV312",
+        "Oahu:B28"
+      ]
+    },
+    {
+      "alias": "B290",
+      "records": [
+        "Honolulu:BV415",
+        "Oahu:BV38"
+      ]
+    },
+    {
+      "alias": "MG030",
+      "records": [
+        "Honolulu:B27",
+        "Oahu:B27"
+      ]
+    },
+    {
+      "alias": "MG060",
+      "records": [
+        "Honolulu:B311",
+        "Oahu:B311"
+      ]
+    },
+    {
+      "alias": "G140",
+      "records": [
+        "Honolulu:G47",
+        "Oahu:BGY38",
+        "Oahu:WG05"
+      ]
+    },
+    {
+      "alias": "G070",
+      "records": [
+        "Honolulu:YG112",
+        "Oahu:CG28"
+      ]
+    },
+    {
+      "alias": "G080",
+      "records": [
+        "Honolulu:YG113",
+        "Oahu:GG16",
+        "Oahu:WG08"
+      ]
+    },
+    {
+      "alias": "G190",
+      "records": [
+        "Honolulu:YG611",
+        "Oahu:BG310"
+      ]
+    },
+    {
+      "alias": "BG050",
+      "records": [
+        "Honolulu:BGY00",
+        "Oahu:BGY00"
+      ]
+    },
+    {
+      "alias": "WG050",
+      "records": [
+        "Honolulu:YGY13",
+        "Oahu:YGY13"
+      ]
+    },
+    {
+      "alias": "FY010",
+      "records": [
+        "Honolulu:FY00",
+        "Oahu:FY00"
+      ]
+    },
+    {
+      "alias": "FY020",
+      "records": [
+        "Honolulu:FY01",
+        "Oahu:FY01"
+      ]
+    },
+    {
+      "alias": "FY030",
+      "records": [
+        "Honolulu:FY02",
+        "Oahu:FY02"
+      ]
+    },
+    {
+      "alias": "FY050",
+      "records": [
+        "Honolulu:FY04",
+        "Oahu:FY04"
+      ]
+    },
+    {
+      "alias": "YG100",
+      "records": [
+        "Honolulu:E111",
+        "Oahu:E111"
+      ]
+    }
+  ],
+  "ambiguousOldCodes": [
+    {
+      "oldCode": "G020",
+      "records": [
+        "Honolulu:Y14",
+        "Oahu:YGY01"
+      ]
+    },
+    {
+      "oldCode": "YG040",
+      "records": [
+        "Honolulu:E14",
+        "Oahu:YGY25"
+      ]
+    },
+    {
+      "oldCode": "E440",
+      "records": [
+        "Honolulu:E211",
+        "Oahu:E315"
+      ]
+    },
+    {
+      "oldCode": "E460",
+      "records": [
+        "Honolulu:E314",
+        "Oahu:E413"
+      ]
+    },
+    {
+      "oldCode": "B190",
+      "records": [
+        "Honolulu:BV312",
+        "Oahu:B28"
+      ]
+    },
+    {
+      "oldCode": "B290",
+      "records": [
+        "Honolulu:BV415",
+        "Oahu:BV38"
+      ]
+    },
+    {
+      "oldCode": "MG030",
+      "records": [
+        "Honolulu:B27",
+        "Oahu:B27"
+      ]
+    },
+    {
+      "oldCode": "MG060",
+      "records": [
+        "Honolulu:B311",
+        "Oahu:B311"
+      ]
+    },
+    {
+      "oldCode": "G140",
+      "records": [
+        "Honolulu:G47",
+        "Oahu:BGY38",
+        "Oahu:WG05"
+      ]
+    },
+    {
+      "oldCode": "G070",
+      "records": [
+        "Honolulu:YG112",
+        "Oahu:CG28"
+      ]
+    },
+    {
+      "oldCode": "G080",
+      "records": [
+        "Honolulu:YG113",
+        "Oahu:GG16",
+        "Oahu:WG08"
+      ]
+    },
+    {
+      "oldCode": "G190",
+      "records": [
+        "Honolulu:YG611",
+        "Oahu:BG310"
+      ]
+    },
+    {
+      "oldCode": "BG050",
+      "records": [
+        "Honolulu:BGY00",
+        "Oahu:BGY00"
+      ]
+    },
+    {
+      "oldCode": "WG050",
+      "records": [
+        "Honolulu:YGY13",
+        "Oahu:YGY13"
+      ]
+    },
+    {
+      "oldCode": "FY010",
+      "records": [
+        "Honolulu:FY00",
+        "Oahu:FY00"
+      ]
+    },
+    {
+      "oldCode": "FY020",
+      "records": [
+        "Honolulu:FY01",
+        "Oahu:FY01"
+      ]
+    },
+    {
+      "oldCode": "FY030",
+      "records": [
+        "Honolulu:FY02",
+        "Oahu:FY02"
+      ]
+    },
+    {
+      "oldCode": "FY050",
+      "records": [
+        "Honolulu:FY04",
+        "Oahu:FY04"
+      ]
+    },
+    {
+      "oldCode": "YG100",
+      "records": [
+        "Honolulu:E111",
+        "Oahu:E111"
+      ]
+    }
+  ],
+  "duplicateStableIds": [],
+  "duplicateSeriesCodes": [],
   "invalidHex": [],
   "missingRequired": [],
   "setCounts": {
@@ -26,33 +313,42 @@
     "168": 168,
     "216": 216,
     "320": 320,
-    "ALL": 344,
+    "ALL": 664,
     "PASTEL96": 96,
     "PASTEL48": 48,
     "PASTEL48B": 48,
     "MID48": 48,
     "SKIN24": 24,
     "SKIN36": 36,
-    "GRAY36": 36
+    "GRAY36": 36,
+    "OAHU320": 320,
+    "OAHU200": 200,
+    "OAHU120NEW": 120,
+    "KAALA-CROSS-REFERENCE": 1
   },
   "checks": {
-    "websiteRecordCount344": true,
-    "officialReference344": true,
-    "official320Reference320": true,
-    "all344CodesMapped": true,
-    "officialCollectionCount15": true,
+    "unifiedRecordCount664": true,
+    "honolulu344": true,
+    "oahu320": true,
+    "allHonoluluReferenceCodesMapped": true,
+    "officialHonolulu320Reference": true,
+    "officialCollectionReferenceCount18": true,
     "collectionMembershipsMatch": true,
-    "uniqueCodes": true,
     "uniqueStableIds": true,
-    "uniqueLegacyIds": true,
-    "uniqueAliases": true,
+    "uniqueCodesWithinSeries": true,
     "validHexSyntax": true,
     "requiredFields": true,
-    "allColorsViewConfigured": true
+    "allColorsViewConfigured": true,
+    "oahu200Count": true,
+    "oahuNew120Count": true,
+    "oahu320Count": true,
+    "cranberryCrossSeries": true
   },
   "limitations": [
+    "Oahu old-code mappings are OCR-transcribed and marked for review unless directly visually checked.",
+    "Oahu descriptive names are provisional code labels where the supplied chart does not print a name.",
+    "Only the Cranberry Kaala cross-series mapping is verified; the full Kaala catalog is not included.",
     "HEX values are approximations sampled from official digital comparison charts, not calibrated physical ink measurements.",
-    "Copic equivalents remain third-party reference values and are not certified by Ohuhu.",
-    "The legacy 80 filter is not listed on the current official index; only uniquely mapped legacy records are included."
+    "No browser-based visual regression test was completed."
   ]
 }

@@ -1,4 +1,4 @@
-import { state, saveState, getAllMarkers } from '../data/state.js';
+import { state, saveState, getAllMarkers, markerKey, resolveMarker } from '../data/state.js';
 import { blendMultiplyAlpha } from '../data/colorMath.js';
 import { addToTray } from '../tray/blendingTray.js';
 
@@ -11,7 +11,7 @@ export function updateGlazeLabUI() {
     container.style.gridTemplateColumns = `repeat(${count}, minmax(0, 1fr))`;
 
     const all = getAllMarkers().filter(m => m.code !== "0");
-    const options = all.map(m => `<option value="${m.code}">${m.code} - ${m.name}</option>`).join('');
+    const options = all.map(m => `<option value="${markerKey(m)}">${m.code} · ${m.primarySeries || 'Honolulu'} - ${m.name}</option>`).join('');
 
     let html = '';
     for (let i = 1; i <= count; i++) {
@@ -33,9 +33,9 @@ export function updateGlazeLabUI() {
         `;
     }
     container.innerHTML = html;
-    if (document.getElementById('glazeLayer1')) document.getElementById('glazeLayer1').value = "Y02";
-    if (document.getElementById('glazeLayer2')) document.getElementById('glazeLayer2').value = "B02";
-    if (document.getElementById('glazeLayer3')) document.getElementById('glazeLayer3').value = "B09";
+    if (document.getElementById('glazeLayer1')) document.getElementById('glazeLayer1').value = markerKey(resolveMarker('Y02') || all[0]);
+    if (document.getElementById('glazeLayer2')) document.getElementById('glazeLayer2').value = markerKey(resolveMarker('B02') || all[1]);
+    if (document.getElementById('glazeLayer3')) document.getElementById('glazeLayer3').value = markerKey(resolveMarker('B09') || all[2]);
     computeGlazeStack();
     renderGlazeHistory();
 }
@@ -51,9 +51,9 @@ export function computeGlazeStack() {
     for (let i = 1; i <= count; i++) {
         const sel = document.getElementById(`glazeLayer${i}`);
         if (!sel) continue;
-        const m = all.find(x => x.code === sel.value);
+        const m = resolveMarker(sel.value);
         if (!m) continue;
-        codes.push(m.code);
+        codes.push(`${m.code} (${m.primarySeries || 'Honolulu'})`);
 
         if (i === 1) {
             currentHex = m.hex;
@@ -80,7 +80,8 @@ export function saveGlazeRecipe() {
     for (let i = 1; i <= count; i++) {
         const sel = document.getElementById(`glazeLayer${i}`);
         if (sel) {
-            const code = sel.value;
+            const marker = resolveMarker(sel.value);
+            const code = marker ? `${marker.code} (${marker.primarySeries || 'Honolulu'})` : sel.value;
             const op = i === 1 ? 100 : document.getElementById(`glazeOpacity${i}`).value;
             layers.push(`${code} @${op}%`);
         }

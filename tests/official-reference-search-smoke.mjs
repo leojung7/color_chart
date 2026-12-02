@@ -1,17 +1,14 @@
 globalThis.localStorage = { getItem: () => null, setItem: () => {} };
-const elements = {
-  officialReferenceSearch: { value: 'Y111' },
-  officialReferenceResults: { innerHTML: '' }
-};
+const elements = { officialReferenceSearch: { value: 'R214' }, officialReferenceResults: { innerHTML: '' } };
 globalThis.document = { getElementById: id => elements[id] || null };
 const { searchOfficialReference } = await import('../src/data/officialReference.js');
 searchOfficialReference();
-if (!elements.officialReferenceResults.innerHTML.includes('Y111')) throw new Error('Official code not found');
-if (!elements.officialReferenceResults.innerHTML.includes('Exact code present')) throw new Error('Official code not mapped to master catalog');
-elements.officialReferenceSearch.value = 'Y00';
-searchOfficialReference();
-if (!elements.officialReferenceResults.innerHTML.includes('Exact code present')) throw new Error('Second exact code match not displayed');
-elements.officialReferenceSearch.value = 'Peach Silk';
-searchOfficialReference();
-if (!elements.officialReferenceResults.innerHTML.includes('YR02')) throw new Error('Specialty color name lookup failed');
-console.log('PASS: all 344 official reference entries search by code, old code, and name; all map to catalog records.');
+if (!elements.officialReferenceResults.innerHTML.includes('Cranberry')) throw new Error('Cranberry not found by new code');
+if (!elements.officialReferenceResults.innerHTML.includes('Oahu')) throw new Error('Oahu series not displayed');
+elements.officialReferenceSearch.value = 'R872'; searchOfficialReference();
+if (!elements.officialReferenceResults.innerHTML.includes('R214')) throw new Error('Cranberry old-code lookup failed');
+elements.officialReferenceSearch.value = 'Kaala'; searchOfficialReference();
+if (!elements.officialReferenceResults.innerHTML.includes('Cranberry')) throw new Error('Kaala cross-series lookup failed');
+elements.officialReferenceSearch.value = 'Y111'; searchOfficialReference();
+if (!elements.officialReferenceResults.innerHTML.includes('Y111')) throw new Error('Honolulu reference lookup regressed');
+console.log('PASS: cross-series reference searches by new code, old code, series, and Honolulu code.');

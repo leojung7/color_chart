@@ -1,0 +1,23 @@
+{
+  "source": "Ohuhu official Color Codes Index and user-uploaded official A4 comparison charts",
+  "sourceUrl": "https://ca.ohuhu.com/pages/color-codes-index",
+  "catalogs": [
+    {
+      "series": "Honolulu / Honolulu B",
+      "records": 344,
+      "status": "reconciled in V3"
+    },
+    {
+      "series": "Oahu",
+      "records": 320,
+      "status": "new codes and digital swatches transcribed from official Oahu 320 chart; OCR review flags retained"
+    },
+    {
+      "series": "Kaala",
+      "records": 1,
+      "status": "cross-series mapping confirmed for Cranberry from supplied official index screenshot; full Kaala 173-color mapping not yet integrated"
+    }
+  ],
+  "important": "Stable marker IDs are used because the same new code can occur in more than one Ohuhu series. Code alone is not a unique record key.",
+  "hexMethod": "Median RGB from the interior of the official digital chart swatch; screen approximation, not physical ink measurement."
+}

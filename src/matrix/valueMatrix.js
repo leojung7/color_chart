@@ -1,4 +1,4 @@
-import { state, saveState, getAllMarkers } from '../data/state.js';
+import { state, saveState, getAllMarkers, markerKey, resolveMarker } from '../data/state.js';
 import { getLuma } from '../data/colorMath.js';
 import { familyTitles } from '../catalog/catalogConfig.js';
 import { generateBlendRecipe } from '../chart/masterChart.js';
@@ -20,7 +20,7 @@ export function showSmartRecipe(code) {
     banner.innerHTML = `
         <div class="flex items-center justify-between mb-3">
             <span class="text-xs font-bold text-indigo-300 uppercase">5-Step Smart Blend Recipe for ${code}</span>
-            <button onclick="loadRecipeToTray(['${steps.map(s => s.m.code).join("','")}'])" class="bg-indigo-600 text-white text-xs px-3 py-1 rounded-lg">Load 5-Step into Tray</button>
+            <button onclick="loadRecipeToTray(['${steps.map(s => markerKey(s.m)).join("','")}'])" class="bg-indigo-600 text-white text-xs px-3 py-1 rounded-lg">Load 5-Step into Tray</button>
         </div>
         <div class="grid grid-cols-5 gap-2">
             ${steps.map(s => `
@@ -35,7 +35,7 @@ export function showSmartRecipe(code) {
 }
 
 export function loadRecipeToTray(codes) {
-    state.tray = Array.from(new Set(codes)).slice(0, 6);
+    state.tray = Array.from(new Set(codes.map(code => resolveMarker(code)).filter(Boolean).map(markerKey))).slice(0, 6);
     saveState();
     renderTray();
 }
@@ -44,7 +44,7 @@ export function renderValueMatrix() {
     const container = document.getElementById('matrixContainer');
     if (!container) return;
     const all = getAllMarkers();
-    const families = ["R", "YR", "Y", "YG", "G", "BG", "B", "BV", "V", "RV", "E"];
+    const families = ["R", "YR", "Y", "YG", "G", "BG", "B", "BV", "V", "RV", "E", "BGY", "YGY", "CG", "WG", "GG", "MG", "FY", "RP"];
     container.innerHTML = families.map(fam => {
         const famMarkers = all.filter(m => m.fam === fam).sort((a, b) => getLuma(b.hex) - getLuma(a.hex));
         if (!famMarkers.length) return '';
@@ -53,9 +53,9 @@ export function renderValueMatrix() {
                 <h3 class="text-xs font-bold text-slate-300 uppercase mb-3">${familyTitles[fam]}</h3>
                 <div class="grid grid-cols-4 sm:grid-cols-6 md:grid-cols-8 gap-2">
                     ${famMarkers.map(m => `
-                        <div onclick="showSmartRecipe('${m.code}')" class="cursor-pointer p-2 rounded border border-slate-800 bg-slate-900 text-center hover:border-indigo-500 transition">
+                        <div onclick="showSmartRecipe('${markerKey(m)}')" class="cursor-pointer p-2 rounded border border-slate-800 bg-slate-900 text-center hover:border-indigo-500 transition">
                             <div class="h-6 rounded mb-1" style="background-color:${m.hex}"></div>
-                            <div class="text-[10px] font-bold mono">${m.code}</div>
+                            <div class="text-[10px] font-bold mono">${m.code}</div><div class="text-[8px] text-indigo-300">${m.primarySeries || 'Honolulu'}</div>
                         </div>
                     `).join('')}
                 </div>

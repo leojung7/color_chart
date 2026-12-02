@@ -21,18 +21,30 @@ export function markerKey(marker) {
 function uniqueMarkerMatch(identifier, allMarkers = getAllMarkers()) {
     if (!identifier) return null;
     const q = String(identifier).trim().toLowerCase();
-    const exact = allMarkers.filter(m =>
-        String(m.id || '').toLowerCase() === q ||
-        String(m.code || '').toLowerCase() === q
-    );
+    const byId = allMarkers.filter(m => String(m.id || '').toLowerCase() === q);
+    if (byId.length === 1) return byId[0];
+    if (byId.length > 1) return null;
+
+    const exact = allMarkers.filter(m => String(m.code || '').toLowerCase() === q);
     if (exact.length === 1) return exact[0];
-    if (exact.length > 1) return null;
+    if (exact.length > 1) {
+        // Backward compatibility: old saved state was Honolulu-only, so prefer that series.
+        const legacyPreferred = exact.filter(m => m.primarySeries === 'Honolulu' || (m.series || []).includes('Honolulu'));
+        return legacyPreferred.length === 1 ? legacyPreferred[0] : null;
+    }
+
     const secondary = allMarkers.filter(m =>
         String(m.old || '').toLowerCase() === q ||
         (Array.isArray(m.aliases) && m.aliases.some(a => String(a).toLowerCase() === q)) ||
-        (Array.isArray(m.legacyIds) && m.legacyIds.some(a => String(a).toLowerCase() === q))
+        (Array.isArray(m.legacyIds) && m.legacyIds.some(a => String(a).toLowerCase() === q)) ||
+        Object.values(m.seriesCodes || {}).some(a => String(a).toLowerCase() === q)
     );
-    return secondary.length === 1 ? secondary[0] : null;
+    if (secondary.length === 1) return secondary[0];
+    if (secondary.length > 1) {
+        const legacyPreferred = secondary.filter(m => m.primarySeries === 'Honolulu' || (m.series || []).includes('Honolulu'));
+        return legacyPreferred.length === 1 ? legacyPreferred[0] : null;
+    }
+    return null;
 }
 
 export function resolveMarker(identifier) {
@@ -52,14 +64,18 @@ function migrateCodeList(list, allMarkers) {
     if (!Array.isArray(list)) return [];
     return list.map(value => {
         const marker = uniqueMarkerMatch(value, allMarkers);
-        return marker ? marker.code : value;
+        return marker ? markerKey(marker) : value;
     });
 }
 
 function loadInitialState() {
     try {
         const parsed = JSON.parse(localStorage.getItem('ohuhu_ultimate_v5') || 'null');
-        if (!parsed) return structuredClone(defaultState);
+        if (!parsed) {
+            const initial = structuredClone(defaultState);
+            initial.palettes = initial.palettes.map(p => ({ ...p, codes: migrateCodeList(p.codes, masterMarkers) }));
+            return initial;
+        }
         const customMarkers = Array.isArray(parsed.customMarkers) ? parsed.customMarkers : [];
         const allMarkers = [...masterMarkers, ...customMarkers];
         const palettes = Array.isArray(parsed.palettes) ? parsed.palettes.map(p => ({

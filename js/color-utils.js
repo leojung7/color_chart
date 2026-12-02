@@ -26,8 +26,9 @@ export function getContrastColor(hex) {
 }
 
 export function classifyTemperature(marker) {
-    if (tempCache.has(marker.code)) {
-        return tempCache.get(marker.code);
+    const cacheKey = marker.id || `${marker.primarySeries || 'Honolulu'}:${marker.code}`;
+    if (tempCache.has(cacheKey)) {
+        return tempCache.get(cacheKey);
     }
 
     let temp = 'neutral';
@@ -50,6 +51,6 @@ export function classifyTemperature(marker) {
         else temp = 'neutral';
     }
 
-    tempCache.set(marker.code, temp);
+    tempCache.set(cacheKey, temp);
     return temp;
 }

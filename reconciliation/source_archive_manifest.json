@@ -28,9 +28,12 @@
     }
   ],
   "totalFiles": 93,
-  "catalogFamily": "Honolulu / Honolulu B only",
+  "catalogFamily": "Unified app catalog: Honolulu / Honolulu B + Oahu; series remain separately identified",
   "separateFamilies": [
-    "Oahu",
-    "Kaala"
+    "Kaala cross-series references are not a full Kaala catalog; only directly verified rows are included."
+  ],
+  "integratedFamilies": [
+    "Honolulu / Honolulu B (344)",
+    "Oahu (320)"
   ]
 }

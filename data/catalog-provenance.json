@@ -1,14 +1,17 @@
 {
-  "catalog": "Honolulu / Honolulu B Series",
-  "officialUniqueColorCount": 344,
+  "catalog": "Unified Ohuhu Marker Catalog: Honolulu / Honolulu B + Oahu; Kaala cross-reference where verified",
+  "officialUniqueColorCount": 664,
   "primarySources": [
     "Ohuhu official Canadian Color Codes Index",
     "User-uploaded official A4 chart archives",
-    "User-uploaded official comparison chart images"
+    "User-uploaded official comparison chart images",
+    "Ohuhu official Oahu 320 A4 comparison chart from user-uploaded archive"
   ],
   "indexUrl": "https://ca.ohuhu.com/pages/color-codes-index",
   "hexMethod": "Median RGB sampled from the interior of each official digital comparison-chart swatch; values are digital chart approximations, not physical ink measurements.",
   "oahuKaalaHandling": "Oahu and Kaala archives are retained as separate source families and are not mixed into this Honolulu catalog.",
   "colorlessBlender": "The 120 code is Black. Colorless Blender is not counted as one of the 344 color markers.",
-  "legacy80": "Retained as a legacy website filter, not listed on the current official index."
+  "legacy80": "Retained as a legacy website filter, not listed on the current official index.",
+  "oahuHandling": "Oahu 320 is now included as a separate series with its own stable marker IDs and collection memberships. Oahu names not printed on the supplied comparison chart are shown as provisional code labels; OCR-transcribed old-code mappings are flagged for review.",
+  "kaalaHandling": "Kaala is not fully reconciled. Only the Cranberry cross-series row (old code R872, new code R214) is included because it is directly visible in the user-supplied official index screenshot."
 }

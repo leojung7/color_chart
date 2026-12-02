@@ -59,12 +59,14 @@ export function getFilteredMarkers() {
         if (temp !== 'ALL' && getTemperature(m) !== temp) return false;
 
         if (query) {
-            const matchCode = m.code.toLowerCase().includes(query);
+            const matchCode = String(m.code || '').toLowerCase().includes(query) || String(m.displayCode || '').toLowerCase().includes(query);
             const matchName = m.name.toLowerCase().includes(query);
             const matchOld = (m.old || '').toLowerCase().includes(query);
             const matchCopic = (m.copic || '').toLowerCase().includes(query);
             const matchAlias = (m.aliases || []).some(a => String(a).toLowerCase().includes(query));
-            if (!matchCode && !matchName && !matchOld && !matchCopic && !matchAlias) return false;
+            const matchSeries = (m.series || [m.primarySeries || 'Honolulu']).some(a => String(a).toLowerCase().includes(query));
+            const matchSeriesCode = Object.values(m.seriesCodes || {}).some(a => String(a).toLowerCase().includes(query));
+            if (!matchCode && !matchName && !matchOld && !matchCopic && !matchAlias && !matchSeries && !matchSeriesCode) return false;
         }
         return true;
     });
@@ -118,25 +120,28 @@ export function renderSwatchCard(m, mode) {
 
     const inkColor = inkPct === 0 ? 'text-rose-400 font-bold' : inkPct <= 25 ? 'text-amber-400 font-bold' : 'opacity-65';
     const inkLabel = inkPct === 0 ? 'EMPTY' : `${inkPct}%`;
+    const markerId = m.id || m.code;
+    const seriesLabel = (m.series || [m.primarySeries || 'Honolulu']).join(' / ');
 
     return `
         <div class="swatch-card rounded-lg p-2.5 border ${isDup ? 'border-amber-400 ring-1 ring-amber-400/50' : isSwatched ? 'border-emerald-500/70' : 'border-slate-500/30'} flex flex-col justify-between select-none bg-slate-950/60">
             <div>
-                <div class="swatch-dye h-9 rounded-md mb-2 flex items-center justify-between px-2 shadow-inner cursor-pointer" onclick="toggleSwatch('${m.code}')" style="background-color:${m.hex}">
-                    <button onclick="event.stopPropagation();toggleFavorite('${m.code}')" class="text-xs ${isFav ? 'text-amber-300 drop-shadow' : 'text-slate-900/40 hover:text-slate-900'}">★</button>
+                <div class="swatch-dye h-9 rounded-md mb-2 flex items-center justify-between px-2 shadow-inner cursor-pointer" onclick="toggleSwatch('${markerId}')" style="background-color:${m.hex}">
+                    <button onclick="event.stopPropagation();toggleFavorite('${markerId}')" class="text-xs ${isFav ? 'text-amber-300 drop-shadow' : 'text-slate-900/40 hover:text-slate-900'}">★</button>
                     ${isSwatched ? '<span class="bg-emerald-600 text-white text-[9px] font-bold px-1 rounded">✓</span>' : ''}
                 </div>
-                <div class="flex items-baseline justify-between cursor-pointer" onclick="toggleSwatch('${m.code}')">
+                <div class="flex items-baseline justify-between cursor-pointer" onclick="toggleSwatch('${markerId}')">
                     <span class="text-xs font-bold mono">${m.code}</span>
                     <span class="text-[9px] mono opacity-60">C:${m.copic || '-'}</span>
                 </div>
                 <div class="text-[11px] opacity-80 truncate">${m.name}</div>
+                <div class="text-[9px] text-indigo-300/80 truncate">${seriesLabel}</div>
                 <div class="text-[9px] mono opacity-50">Old: ${m.old || '-'}</div>
             </div>
             <div class="mt-2 pt-1.5 border-t border-slate-500/20 flex items-center justify-between">
-                <button onclick="cycleInkPct('${m.code}')" title="Cycle Ink Percentage" class="text-[9px] mono ${inkColor}">💧${inkLabel}</button>
-                <button onclick="autoBlend('${m.code}')" title="3-Marker Shading Blend" class="text-[10px] font-semibold text-amber-500 hover:underline">Blend</button>
-                <button onclick="addToTray('${m.code}')" class="text-[10px] font-semibold text-indigo-400 hover:underline">+ Tray</button>
+                <button onclick="cycleInkPct('${markerId}')" title="Cycle Ink Percentage" class="text-[9px] mono ${inkColor}">💧${inkLabel}</button>
+                <button onclick="autoBlend('${markerId}')" title="3-Marker Shading Blend" class="text-[10px] font-semibold text-amber-500 hover:underline">Blend</button>
+                <button onclick="addToTray('${markerId}')" class="text-[10px] font-semibold text-indigo-400 hover:underline">+ Tray</button>
             </div>
         </div>
     `;
@@ -181,18 +186,18 @@ export function cycleInkPct(code) {
 export function copyRefillList() {
     const low = getAllMarkers().filter(m => (state.ink[markerKey(m)] !== undefined ? state.ink[markerKey(m)] : 100) <= 25);
     if (low.length === 0) return alert("No markers are at 25% ink or lower.");
-    const txt = "Ohuhu Refill List:\n" + low.map(m => `- ${m.code} (Old: ${m.old}) ${m.name} [${state.ink[markerKey(m)] ?? 100}%]`).join("\n");
+    const txt = "Ohuhu Refill List:\n" + low.map(m => `- ${m.code} (${m.primarySeries || 'Honolulu'}; Old: ${m.old || '—'}) ${m.name} [${state.ink[markerKey(m)] ?? 100}%]`).join("\n");
     navigator.clipboard.writeText(txt);
     alert(`Copied ${low.length} low/empty markers!`);
 }
 
-export function generateBlendRecipe(code) {
-    const target = getAllMarkers().find(m => m.code === code);
+export function generateBlendRecipe(identifier) {
+    const target = resolveMarker(identifier);
     if (!target) return null;
     const family = getAllMarkers()
-        .filter(m => m.fam === target.fam && m.code !== "0")
+        .filter(m => m.fam === target.fam && m.code !== "0" && (m.primarySeries || 'Honolulu') === (target.primarySeries || 'Honolulu'))
         .sort((a, b) => getLuma(b.hex) - getLuma(a.hex));
-    const i = family.findIndex(m => m.code === code);
+    const i = family.findIndex(m => markerKey(m) === markerKey(target));
     return {
         highlight: family[Math.max(0, i - 2)],
         light: family[Math.max(0, i - 1)],
@@ -205,7 +210,7 @@ export function generateBlendRecipe(code) {
 export function autoBlend(code) {
     const recipe = generateBlendRecipe(code);
     if (!recipe) return;
-    const triad = Array.from(new Set([recipe.light.code, recipe.base.code, recipe.dark.code]));
+    const triad = Array.from(new Set([recipe.light, recipe.base, recipe.dark].map(markerKey)));
     state.tray = triad;
     saveState();
     renderTray();

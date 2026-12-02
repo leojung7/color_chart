@@ -1,4 +1,4 @@
-import { state, saveState, getAllMarkers } from '../data/state.js';
+import { state, saveState, getAllMarkers, resolveMarker, markerKey } from '../data/state.js';
 import { deltaE2000, shiftHexHue } from '../data/colorMath.js';
 import { presetPalettes } from '../catalog/catalogConfig.js';
 import { renderTray } from '../tray/blendingTray.js';
@@ -6,7 +6,7 @@ import { renderTray } from '../tray/blendingTray.js';
 export function loadPresetPalette(type) {
     const codes = presetPalettes[type];
     if (!codes) return;
-    state.tray = [...codes];
+    state.tray = codes.map(code => resolveMarker(code)).filter(Boolean).map(markerKey);
     saveState();
     renderTray();
     const names = {
@@ -57,11 +57,11 @@ export function analyzeWheelColor(hex) {
                     <div class="w-9 h-9 rounded-lg border border-slate-700" style="background-color:${res.marker.hex}"></div>
                     <div>
                         <div class="text-[10px] uppercase text-slate-400">${h.role}</div>
-                        <div class="text-xs font-bold mono">${res.marker.code} — ${res.marker.name}</div>
+                        <div class="text-xs font-bold mono">${res.marker.code} — ${res.marker.name} (${res.marker.primarySeries || 'Honolulu'})</div>
                         <div class="text-[9px] text-slate-500">ΔE 2000: ${res.dist}</div>
                     </div>
                 </div>
-                <button onclick="addToTray('${res.marker.code}')" class="text-xs text-indigo-400 hover:underline">+ Tray</button>
+                <button onclick="addToTray('${markerKey(res.marker)}')" class="text-xs text-indigo-400 hover:underline">+ Tray</button>
             </div>
         `;
     }).join('');
@@ -104,9 +104,10 @@ function renderChallengeCards(markers, title) {
             <div class="h-14 rounded-lg mb-2 border border-slate-700" style="background-color:${m.hex}"></div>
             <div>
                 <div class="text-xs font-bold mono">${m.code}</div>
+                <div class="text-[10px] text-indigo-300">${m.primarySeries || 'Honolulu'}</div>
                 <div class="text-[10px] text-slate-400 truncate">${m.name}</div>
             </div>
-            <button onclick="addToTray('${m.code}')" class="mt-2 text-[10px] text-indigo-400 hover:underline">+ Tray</button>
+            <button onclick="addToTray('${markerKey(m)}')" class="mt-2 text-[10px] text-indigo-400 hover:underline">+ Tray</button>
         </div>
     `).join('');
 }

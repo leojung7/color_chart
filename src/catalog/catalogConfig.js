@@ -1,7 +1,7 @@
 export const MAX_PALETTES = 100;
 
 export const availableSets = [
-    { id: "ALL", label: "All 344 Official Colors" },
+    { id: "ALL", label: "All 664 Honolulu + Oahu Colors" },
     { id: "320", label: "Honolulu 320 Basic" },
     { id: "216", label: "Honolulu 216" },
     { id: "168", label: "Honolulu 168" },
@@ -17,7 +17,11 @@ export const availableSets = [
     { id: "SKIN24", label: "24 Skin Tone" },
     { id: "SKIN36", label: "36 Skin Tone" },
     { id: "GRAY36", label: "36 Gray Tone" },
-    { id: "80", label: "Legacy 80 (not on official index)" }
+    { id: "80", label: "Legacy 80 (not on official index)" },
+    { id: "OAHU320", label: "Oahu 320 Basic" },
+    { id: "OAHU200", label: "Oahu 200 Basic" },
+    { id: "OAHU120NEW", label: "Oahu New 120" },
+    { id: "KAALA-CROSS-REFERENCE", label: "Kaala Cross-Series References" }
 ];
 
 export const familyTitles = {
